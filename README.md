@@ -1,2 +1,119 @@
-# 2026-Tech-Interview-Questions
-Daily curated North America tech interview questions (SWE, Data, PM, ML) by Linkjob.ai
+# Daily North America Tech Interview Questions by Linkjob.ai
+
+> **Real interview questions, curated daily for North American tech job seekers.** This repository tracks high-frequency interview questions reported at major North American tech companies (Google, Meta, Amazon, Microsoft, Apple, OpenAI, Stripe, Uber, Databricks and more) across **Software Engineering, Data Science & Analytics, Product Management, and Machine Learning & AI**.
+
+Preparing for a tech interview is hard enough without guessing what gets asked. We collect recently reported questions from public candidate interview experiences, summarize each one in a single line, and link the matching Linkjob AI interview guide when we have one. **Linkjob AI is an AI interview assistant that helps you get through interviews more smoothly**, with real-time support while you interview.
+
+<p align="center">
+  <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=repo&utm_campaign=tech_interview_questions">
+    <img src="./static/img/linkjob-cta.svg" alt="Try Linkjob.ai — Real-Time AI Interview Assistant" width="600">
+  </a>
+</p>
+
+<p align="center"><b>👉 <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=repo&utm_campaign=tech_interview_questions">Get real-time AI interview assistance with Linkjob AI</a></b></p>
+
+---
+
+> [!NOTE]
+> ⏳ **Only interview questions curated in the last 14 days are highlighted here.** This list is the tip of the iceberg: for full company-by-company interview guides, round breakdowns and more real questions, visit the [Linkjob AI interview guides](https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=repo_guides&utm_campaign=tech_interview_questions).
+
+<p align="center">
+  <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=repo_guides&utm_campaign=tech_interview_questions">
+    <img src="./static/img/full-guides-cta.svg" alt="See all interview guides on Linkjob.ai" width="560">
+  </a>
+</p>
+
+## 📚 Interview Questions by Role
+
+Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it.
+
+<!-- TABLE_START -->
+<p align="center"><sub>Last updated: <b>Dec 17, 2026</b> · 29 questions · SWE 10 · DATA 7 · PM 6 · ML 6</sub></p>
+
+<details open>
+<summary><b>💻 Software Engineering (SWE)</b> — 10 questions</summary>
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Google** | Software Engineer | Coding | Generate sequential license plates, then extend your solution as the interviewer adds follow-up requirements that make the approach more flexible. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
+| **Google** | Software Engineer | Coding | Car rental scheduling: find the minimum number of cars needed to cover a set of rentals (sorting + two pointers); follow-up changes the ask to returning the actual car assignments (min-heap). | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
+| **Meta** | Software Engineer (E5) | System Design | Design a notification system that alerts ~1M users about a flash sale; expect deep dives on the fan-out service and queue handling. | [📖 Guide](https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 16 |
+| **Meta** | Software Engineer (E5) | Coding | Merge k Sorted Lists, followed by an in-depth discussion of heap memory management. | [📖 Guide](https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 16 |
+| **Microsoft** | Senior Software Engineer | System Design | Build a simulation system for ads allocation: assign by priority (precompute/sort for large data), track ads already placed on a page to avoid mutually exclusive ads, and partition by page id when the data cannot fit in memory. | [📖 Guide](https://www.linkjob.ai/interview-questions/microsoft-system-design-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 15 |
+| **Stripe** | Software Engineer | Integration | Payment reconciliation in 4 parts (integration round): reconcile payment records via API calls and finish with a final report function; candidates report running out of time. | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-integration-round/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 15 |
+| **Stripe** | Software Engineer | Bug Bash | Bug bash: you are dropped into an unfamiliar codebase with failing tests and must diagnose what is broken and find the underlying root cause, like an on-call debugging session. | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-integration-round/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 14 |
+| **Databricks** | Software Engineer | Systems Programming | Multithreaded log writer: implement concurrent log writing, choose the right concurrency primitives, start and stop a thread pool, then optimize it. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-system-design-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 14 |
+| **Databricks** | Software Engineer | Coding | Lazy Array: map(fn) must return in O(1) without computing; computation is deferred until indexOf(target), results are cached, and chained maps a.map(f).map(g).indexOf(x) must work. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 13 |
+| **Apple** | Software Engineer | System Design | Design a distributed token-bucket rate limiter that handles requests across multiple servers while ensuring fair usage and preventing abuse. | [📖 Guide](https://www.linkjob.ai/interview-questions/apple-coderpad-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 13 |
+
+</details>
+
+<details>
+<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 7 questions</summary>
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Meta** | Data Scientist | SQL / Analytics (AI-assisted) | Fraud analysis across three tables (platform reports, model data, experiment logs): find the platform where reports declined (April much lower than January) and analyze why; two tables share no join key, so assumptions must be discussed with the interviewer. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
+| **Uber** | Senior Data Scientist | Product / Metrics Case | Evaluate the business impact of a lower ETA. Follow-up: how would you evaluate it if you cannot run a switchback experiment? | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
+| **Uber** | Senior Data Scientist | Product / Metrics Case | Design a system (metrics + intervention) to help drivers or riders when the actual ETA turns out greater than the expected ETA. | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 16 |
+| **Airbnb** | Senior Data Scientist | Product Case | Two case scenarios, improving search and holding conferences in certain cities; for each, define how you would measure business impact. | [📖 Guide](https://www.linkjob.ai/interview-questions/airbnb-hackerrank-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 16 |
+| **LinkedIn** | Data Scientist | Root Cause Analysis | The number of job applications generated by job recommendation emails suddenly dropped one day. Analyze why by walking the funnel (impressions, opens, clicks, applications). | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 15 |
+| **LinkedIn** | Data Scientist | SQL + Experimentation | Given an experiment cohort table (users, entry time, treatment/control) and a per-user-per-time value table, define a metric and estimate the experiment's impact: difference in means, point estimate and confidence interval. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 15 |
+| **DoorDash** | Data Scientist | Experiment Design | Design an experiment for a DoorDash marketplace change, including whether to use a switchback design or geo randomization, with detailed follow-ups on experiment design. | [📖 Guide](https://www.linkjob.ai/interview-questions/doordash-hackerrank-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 14 |
+
+</details>
+
+<details>
+<summary><b>🧭 Product Management (PM)</b> — 6 questions</summary>
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Meta** | Product Manager | Product Sense | Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 17 |
+| **Meta** | Product Manager | Execution / Metrics | Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
+| **Airbnb** | Product Manager | Product Sense | How would you grow Airbnb's Experiences vertical? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
+| **Airbnb** | Product Manager | Execution / Metrics | If bookings drop by 10%, what do you do? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 15 |
+| **Stripe** | Product Manager | Product Sense | Design an investment app for blue-collar workers. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 14 |
+| **Stripe** | Product Manager | Product Sense | Design a communication app for children. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 13 |
+
+</details>
+
+<details>
+<summary><b>🤖 Machine Learning &amp; AI (ML)</b> — 6 questions</summary>
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Google** | Machine Learning Engineer | ML System Design | Design a real-time recommendation system; expect probes on cold start, monitoring and model iteration, latency optimization (caching, near-line serving) and the latency vs. accuracy tradeoff. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 17 |
+| **OpenAI** | Machine Learning Engineer | ML Coding | Point light source hitting a 1D plane: write a random sampler for landing points, compare the sampled distribution with the given theoretical PDF, then recover the light source position from samples (maximum log-likelihood). | [📖 Guide](https://www.linkjob.ai/interview-questions/openai-ml-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 16 |
+| **OpenAI** | Machine Learning Engineer | Coding | Maintain a 2D grid of rectangles with IDs: add and query how many rectangles cover a cell; support replace/delete; make queries O(1); implement undo; delete all rectangles covering a point with a single undo restoring the batch. | [📖 Guide](https://www.linkjob.ai/interview-questions/openai-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 15 |
+| **OpenAI** | Machine Learning Engineer / SWE | ML Coding | Find noisy annotators and retrain a classifier without them (technical screen). | [📖 Guide](https://www.linkjob.ai/interview-questions/openai-ml-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 14 |
+| **Anthropic** | Machine Learning Engineer | ML Debugging / Safety | A conversational AI model usually gives overly confident but factually wrong answers in high-risk contexts during internal testing. How would you investigate and mitigate the problem? | [📖 Guide](https://www.linkjob.ai/interview-questions/anthropic-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 14 |
+| **Apple** | Machine Learning Engineer | ML System Design | Deploy a real-time computer-vision model on an iPhone: the PyTorch model is ~150MB and inference takes ~200ms; you need something closer to 30ms. How do you get there? | [📖 Guide](https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 13 |
+
+</details>
+<!-- TABLE_END -->
+
+## 🗂️ How to Use This Repository
+
+1. **Pick your role** above (SWE, Data, PM, ML) and scan the latest questions.
+2. **Open the Related Guide** for a deeper, company-specific breakdown of the interview process and questions.
+3. **Practice out loud**, and use **Linkjob AI**, an AI interview assistant that helps you get through interviews more smoothly with real-time support.
+4. ⭐ **Star this repo** to keep the daily updates in your GitHub feed.
+
+## 🔁 Update Schedule
+
+- New questions are added **daily**.
+- The tables are regenerated from [`data/questions.json`](./data/questions.json) by [`scripts/render_readme.py`](./scripts/render_readme.py), which replaces only the block between the `TABLE_START` and `TABLE_END` markers.
+
+## 🙌 Contributing
+
+Interviewed recently? Open an issue or pull request with the company, role, round and the question you were asked (please don't share confidential material). We'll review it and add it to the list.
+
+## ⚠️ Disclaimer
+
+Questions are paraphrased summaries of publicly shared candidate interview experiences and are provided for interview preparation only. Company names and trademarks belong to their respective owners; this repository is not affiliated with or endorsed by any of the companies listed.
+
+---
+
+<p align="center">
+  Built with ❤️ by <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=footer&utm_campaign=tech_interview_questions"><b>Linkjob.ai</b></a> — an AI interview assistant that helps you get through interviews more smoothly.
+</p>
