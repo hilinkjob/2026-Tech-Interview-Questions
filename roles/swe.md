@@ -1,0 +1,36 @@
+# 2026 Software Engineering (SWE) Tech Interview Questions — North America
+
+[← Back to all questions](../README.md) · [Data Science & Analytics (Data)](./data.md) · [Product Management (PM)](./pm.md) · [Machine Learning & AI (ML)](./ml.md)
+
+<p align="center">
+  <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=role_page&utm_campaign=swe">
+    <img src="../static/img/linkjob-cta.svg" alt="Try Linkjob.ai — Real-Time AI Interview Assistant" width="600">
+  </a>
+</p>
+
+**12 questions** for Software Engineering (SWE) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 18, 2026**.
+
+## Software Engineering (SWE) Questions
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Amazon** | Software Engineer (SDE Intern) | Coding | Noisy clients in API logs: given (timestamp, client_id, status_code) logs where status >= 500 is a failure, return clients in the order they first hit >= threshold failures within any window_seconds sliding window (each listed once); follow-ups cover out-of-order logs and O(n) space via time-window bucketing. | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
+| **Amazon** | Software Engineer (SDE Intern) | Coding | Distribution center network: given a hierarchy of distribution centers as adjacency lists, find the closest common parent (LCA in an N-ary tree) of two given centers; follow-ups cover identical nodes and adding sub-connections that turn the tree into an unweighted or weighted graph (BFS / Dijkstra). | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
+| **Google** | Software Engineer | Coding | Generate sequential license plates, then extend your solution as the interviewer adds follow-up requirements that make the approach more flexible. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
+| **Google** | Software Engineer | Coding | Car rental scheduling: find the minimum number of cars needed to cover a set of rentals (sorting + two pointers); follow-up changes the ask to returning the actual car assignments (min-heap). | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
+| **Meta** | Software Engineer (E5) | System Design | Design a notification system that alerts ~1M users about a flash sale; expect deep dives on the fan-out service and queue handling. | [📖 Guide](https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 16 |
+| **Meta** | Software Engineer (E5) | Coding | Merge k Sorted Lists, followed by an in-depth discussion of heap memory management. | [📖 Guide](https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 16 |
+| **Microsoft** | Senior Software Engineer | System Design | Build a simulation system for ads allocation: assign by priority (precompute/sort for large data), track ads already placed on a page to avoid mutually exclusive ads, and partition by page id when the data cannot fit in memory. | [📖 Guide](https://www.linkjob.ai/interview-questions/microsoft-system-design-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 15 |
+| **Stripe** | Software Engineer | Integration | Payment reconciliation in 4 parts (integration round): reconcile payment records via API calls and finish with a final report function; candidates report running out of time. | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-integration-round/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 15 |
+| **Stripe** | Software Engineer | Bug Bash | Bug bash: you are dropped into an unfamiliar codebase with failing tests and must diagnose what is broken and find the underlying root cause, like an on-call debugging session. | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-integration-round/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 14 |
+| **Databricks** | Software Engineer | Systems Programming | Multithreaded log writer: implement concurrent log writing, choose the right concurrency primitives, start and stop a thread pool, then optimize it. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-system-design-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 14 |
+| **Databricks** | Software Engineer | Coding | Lazy Array: map(fn) must return in O(1) without computing; computation is deferred until indexOf(target), results are cached, and chained maps a.map(f).map(g).indexOf(x) must work. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 13 |
+| **Apple** | Software Engineer | System Design | Design a distributed token-bucket rate limiter that handles requests across multiple servers while ensuring fair usage and preventing abuse. | [📖 Guide](https://www.linkjob.ai/interview-questions/apple-coderpad-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 13 |
+
+<p align="center">
+  <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=role_footer&utm_campaign=swe">
+    <img src="../static/img/full-guides-cta.svg" alt="See all interview guides on Linkjob.ai" width="560">
+  </a>
+</p>
+
+[← Back to all questions](../README.md)

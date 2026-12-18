@@ -12,6 +12,31 @@ Preparing for a tech interview is hard enough without guessing what gets asked. 
 
 <p align="center"><b>👉 <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=repo&utm_campaign=tech_interview_questions">Get real-time AI interview assistance with Linkjob AI</a></b></p>
 
+<!-- BROWSE_START -->
+## Browse by Role
+
+Each role has its own page listing every question, newest first. Counts update with each daily render.
+
+| [Software Engineering (SWE)](./roles/swe.md) | [Data Science & Analytics (Data)](./roles/data.md) | [Product Management (PM)](./roles/pm.md) | [Machine Learning & AI (ML)](./roles/ml.md) |
+| :---: | :---: | :---: | :---: |
+| 12 questions | 8 questions | 7 questions | 7 questions |
+<!-- BROWSE_END -->
+
+<!-- UPDATE_LOG_START -->
+## Daily Update Log
+
+This repository is updated **every day**. Latest addition: **Dec 18, 2026** — 5 questions (SWE 2 · DATA 1 · PM 1 · ML 1).
+
+| Date added | New questions | SWE | Data | PM | ML |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **Dec 18, 2026** | **5** | 2 | 1 | 1 | 1 |
+| Dec 17, 2026 | 6 | 2 | 2 | 1 | 1 |
+| Dec 16, 2026 | 7 | 2 | 2 | 2 | 1 |
+| Dec 15, 2026 | 6 | 2 | 2 | 1 | 1 |
+| Dec 14, 2026 | 6 | 2 | 1 | 1 | 2 |
+| Dec 13, 2026 | 4 | 2 | 0 | 1 | 1 |
+<!-- UPDATE_LOG_END -->
+
 ---
 
 > [!NOTE]
@@ -25,7 +50,7 @@ Preparing for a tech interview is hard enough without guessing what gets asked. 
 
 ## 📚 Interview Questions by Role
 
-Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it.
+Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it, or open the matching page from [Browse by Role](#browse-by-role).
 
 <!-- TABLE_START -->
 <p align="center"><sub>Last updated: <b>Dec 18, 2026</b> · 34 questions · SWE 12 · DATA 8 · PM 7 · ML 7</sub></p>
@@ -99,7 +124,7 @@ Each table lists the company, role/track, interview round, a concise summary of 
 
 ## 🗂️ How to Use This Repository
 
-1. **Pick your role** above (SWE, Data, PM, ML) and scan the latest questions.
+1. **Pick your role** in [Browse by Role](#browse-by-role) (SWE, Data, PM, or ML) and scan the latest questions on that page.
 2. **Open the Related Guide** for a deeper, company-specific breakdown of the interview process and questions.
 3. **Practice out loud**, and use **Linkjob AI**, an AI interview assistant that helps you get through interviews more smoothly with real-time support.
 4. ⭐ **Star this repo** to keep the daily updates in your GitHub feed.
@@ -107,7 +132,27 @@ Each table lists the company, role/track, interview round, a concise summary of 
 ## 🔁 Update Schedule
 
 - New questions are added **daily**.
-- The tables are regenerated from [`data/questions.json`](./data/questions.json) by [`scripts/render_readme.py`](./scripts/render_readme.py), which replaces only the block between the `TABLE_START` and `TABLE_END` markers.
+- This README and the dedicated pages in [`roles/`](./roles/) are regenerated from [`data/questions.json`](./data/questions.json) by [`scripts/render_readme.py`](./scripts/render_readme.py). Question tables stay between the `TABLE_START` and `TABLE_END` markers. The Browse by Role bar, Daily Update Log, and FAQ are refreshed from the same file.
+
+<!-- FAQ_START -->
+## FAQ
+
+### Where can I find 2026 North America tech interview questions?
+
+This repository lists **2026 North America tech interview questions** reported at major tech companies, including Google, Meta, Amazon, Microsoft, Apple, OpenAI, Stripe, Uber, and Databricks. Each row is a one-line summary of a publicly shared candidate experience, plus a Linkjob AI guide when one matches.
+
+### How are questions curated every day?
+
+New questions are added **daily** from public interview write-ups, stored in [`data/questions.json`](./data/questions.json), and published here by [`scripts/render_readme.py`](./scripts/render_readme.py). The [Daily Update Log](#daily-update-log) shows how many questions were added on each date, broken out by role.
+
+### Which roles are covered?
+
+Four roles: [Software Engineering (SWE)](./roles/swe.md), [Data Science & Analytics (Data)](./roles/data.md), [Product Management (PM)](./roles/pm.md), and [Machine Learning & AI (ML)](./roles/ml.md).
+
+### How can I practice these questions?
+
+Pick a role, read the latest questions, and open the related guide when it is listed. For real-time help during practice, use [Linkjob AI](https://www.linkjob.ai/?utm_source=github&utm_medium=faq&utm_campaign=general), an AI interview assistant that helps you get through interviews more smoothly.
+<!-- FAQ_END -->
 
 ## 🙌 Contributing
 
