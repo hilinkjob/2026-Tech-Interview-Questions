@@ -8,12 +8,14 @@
   </a>
 </p>
 
-**8 questions** for Data Science & Analytics (Data) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 18, 2026**.
+**10 questions** for Data Science & Analytics (Data) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 19, 2026**.
 
 ## Data Science & Analytics (Data) Questions
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Meta** | Data Engineer | SQL | Given signups(user_id, signup_ts) and events(user_id, event_ts, event_name), calculate Day 7 retention by UTC signup date (counting users who opened the app exactly 7 calendar days after signup and excluding incomplete cohorts); follow-ups cover retaining users with no events (LEFT JOIN) and deduplicating multiple opens on Day 7. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
+| **Amazon** | Data Scientist | ML & NLP Fundamentals | Rapid-fire ML and NLP fundamentals: compare collaborative filtering vs. content-based filtering, intuitively explain the mathematical formulation of GRPO (Group Relative Policy Optimization), and defend modeling choices from past research projects. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
 | **Apple** | Data Scientist | Case Study & Coding | Build and implement a time-series forecast for supply and demand planning: walk through data exploration, method selection, and demand-variation drivers, present the reasoning to a business audience, and code the approach; follow-ups probe past project data pipelines, preprocessing, and model monitoring. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 18 |
 | **Meta** | Data Scientist | SQL / Analytics (AI-assisted) | Fraud analysis across three tables (platform reports, model data, experiment logs): find the platform where reports declined (April much lower than January) and analyze why; two tables share no join key, so assumptions must be discussed with the interviewer. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
 | **Uber** | Senior Data Scientist | Product / Metrics Case | Evaluate the business impact of a lower ETA. Follow-up: how would you evaluate it if you cannot run a switchback experiment? | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |

@@ -19,17 +19,18 @@ Each role has its own page listing every question, newest first. Counts update w
 
 | [Software Engineering (SWE)](./roles/swe.md) | [Data Science & Analytics (Data)](./roles/data.md) | [Product Management (PM)](./roles/pm.md) | [Machine Learning & AI (ML)](./roles/ml.md) |
 | :---: | :---: | :---: | :---: |
-| 12 questions | 8 questions | 7 questions | 7 questions |
+| 13 questions | 10 questions | 8 questions | 8 questions |
 <!-- BROWSE_END -->
 
 <!-- UPDATE_LOG_START -->
 ## Daily Update Log
 
-This repository is updated **every day**. Latest addition: **Dec 18, 2026** — 5 questions (SWE 2 · DATA 1 · PM 1 · ML 1).
+This repository is updated **every day**. Latest addition: **Dec 19, 2026** — 5 questions (SWE 1 · DATA 2 · PM 1 · ML 1).
 
 | Date added | New questions | SWE | Data | PM | ML |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **Dec 18, 2026** | **5** | 2 | 1 | 1 | 1 |
+| **Dec 19, 2026** | **5** | 1 | 2 | 1 | 1 |
+| Dec 18, 2026 | 5 | 2 | 1 | 1 | 1 |
 | Dec 17, 2026 | 6 | 2 | 2 | 1 | 1 |
 | Dec 16, 2026 | 7 | 2 | 2 | 2 | 1 |
 | Dec 15, 2026 | 6 | 2 | 2 | 1 | 1 |
@@ -53,13 +54,14 @@ This repository is updated **every day**. Latest addition: **Dec 18, 2026** — 
 Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it, or open the matching page from [Browse by Role](#browse-by-role).
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 18, 2026</b> · 34 questions · SWE 12 · DATA 8 · PM 7 · ML 7</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 39 questions · SWE 13 · DATA 10 · PM 8 · ML 8</sub></p>
 
 <details open>
-<summary><b>💻 Software Engineering (SWE)</b> — 12 questions</summary>
+<summary><b>💻 Software Engineering (SWE)</b> — 13 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Bloomberg** | Software Engineer Intern | AI-Assisted Coding | AI-assisted coding loop: debug and extend an unfamiliar multi-file codebase alongside an unguarded AI coding assistant — stay in control of what the assistant modifies, write tests, and explain every change in both a small repo (Round 1) and a much larger codebase (Round 2). | [📖 Guide](https://www.linkjob.ai/interview-questions/bloomberg-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 19 |
 | **Amazon** | Software Engineer (SDE Intern) | Coding | Noisy clients in API logs: given (timestamp, client_id, status_code) logs where status >= 500 is a failure, return clients in the order they first hit >= threshold failures within any window_seconds sliding window (each listed once); follow-ups cover out-of-order logs and O(n) space via time-window bucketing. | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
 | **Amazon** | Software Engineer (SDE Intern) | Coding | Distribution center network: given a hierarchy of distribution centers as adjacency lists, find the closest common parent (LCA in an N-ary tree) of two given centers; follow-ups cover identical nodes and adding sub-connections that turn the tree into an unweighted or weighted graph (BFS / Dijkstra). | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
 | **Google** | Software Engineer | Coding | Generate sequential license plates, then extend your solution as the interviewer adds follow-up requirements that make the approach more flexible. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
@@ -76,10 +78,12 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 8 questions</summary>
+<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 10 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Meta** | Data Engineer | SQL | Given signups(user_id, signup_ts) and events(user_id, event_ts, event_name), calculate Day 7 retention by UTC signup date (counting users who opened the app exactly 7 calendar days after signup and excluding incomplete cohorts); follow-ups cover retaining users with no events (LEFT JOIN) and deduplicating multiple opens on Day 7. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
+| **Amazon** | Data Scientist | ML & NLP Fundamentals | Rapid-fire ML and NLP fundamentals: compare collaborative filtering vs. content-based filtering, intuitively explain the mathematical formulation of GRPO (Group Relative Policy Optimization), and defend modeling choices from past research projects. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
 | **Apple** | Data Scientist | Case Study & Coding | Build and implement a time-series forecast for supply and demand planning: walk through data exploration, method selection, and demand-variation drivers, present the reasoning to a business audience, and code the approach; follow-ups probe past project data pipelines, preprocessing, and model monitoring. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 18 |
 | **Meta** | Data Scientist | SQL / Analytics (AI-assisted) | Fraud analysis across three tables (platform reports, model data, experiment logs): find the platform where reports declined (April much lower than January) and analyze why; two tables share no join key, so assumptions must be discussed with the interviewer. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
 | **Uber** | Senior Data Scientist | Product / Metrics Case | Evaluate the business impact of a lower ETA. Follow-up: how would you evaluate it if you cannot run a switchback experiment? | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
@@ -92,10 +96,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>🧭 Product Management (PM)</b> — 7 questions</summary>
+<summary><b>🧭 Product Management (PM)</b> — 8 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Microsoft** | Principal Product Manager | Product Strategy & Design | Choose a product you like, explain how you would change or improve it, and lay out how you would drive revenue from those changes; paired with behavioral deep dives on shifting product strategy and prioritization. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 19 |
 | **Google** | Product Manager | Product Case | Live product case: improve onboarding for a scheduling app — segment users, map funnel drop-offs, prioritize interventions, define success metrics, and defend product tradeoffs under pushback. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 18 |
 | **Meta** | Product Manager | Product Sense | Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 17 |
 | **Meta** | Product Manager | Execution / Metrics | Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
@@ -107,10 +112,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>🤖 Machine Learning &amp; AI (ML)</b> — 7 questions</summary>
+<summary><b>🤖 Machine Learning &amp; AI (ML)</b> — 8 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | Senior Software Engineer, LLM Applications | ML System Design | Design a distributed training system for a trillion-parameter language model, covering GPU utilization, parallelism strategies (data, tensor, pipeline), memory bottlenecks, and compute efficiency under the hood. | [📖 Guide](https://www.linkjob.ai/interview-questions/nvidia-deep-learning-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 19 |
 | **Tesla** | Senior Machine Learning Engineer | Coding & ML | Construct a binary tree from its preorder and inorder traversals (coding round with careful index bookkeeping), paired with an ML deep dive defending past model design decisions, evaluation methodology, and measured production results. | [📖 Guide](https://www.linkjob.ai/interview-questions/tesla-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 18 |
 | **Google** | Machine Learning Engineer | ML System Design | Design a real-time recommendation system; expect probes on cold start, monitoring and model iteration, latency optimization (caching, near-line serving) and the latency vs. accuracy tradeoff. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 17 |
 | **OpenAI** | Machine Learning Engineer | ML Coding | Point light source hitting a 1D plane: write a random sampler for landing points, compare the sampled distribution with the given theoretical PDF, then recover the light source position from samples (maximum log-likelihood). | [📖 Guide](https://www.linkjob.ai/interview-questions/openai-ml-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 16 |
