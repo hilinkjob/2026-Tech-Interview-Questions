@@ -8,12 +8,13 @@
   </a>
 </p>
 
-**12 questions** for Software Engineering (SWE) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 18, 2026**.
+**13 questions** for Software Engineering (SWE) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 19, 2026**.
 
 ## Software Engineering (SWE) Questions
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Bloomberg** | Software Engineer Intern | AI-Assisted Coding | AI-assisted coding loop: debug and extend an unfamiliar multi-file codebase alongside an unguarded AI coding assistant — stay in control of what the assistant modifies, write tests, and explain every change in both a small repo (Round 1) and a much larger codebase (Round 2). | [📖 Guide](https://www.linkjob.ai/interview-questions/bloomberg-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 19 |
 | **Amazon** | Software Engineer (SDE Intern) | Coding | Noisy clients in API logs: given (timestamp, client_id, status_code) logs where status >= 500 is a failure, return clients in the order they first hit >= threshold failures within any window_seconds sliding window (each listed once); follow-ups cover out-of-order logs and O(n) space via time-window bucketing. | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
 | **Amazon** | Software Engineer (SDE Intern) | Coding | Distribution center network: given a hierarchy of distribution centers as adjacency lists, find the closest common parent (LCA in an N-ary tree) of two given centers; follow-ups cover identical nodes and adding sub-connections that turn the tree into an unweighted or weighted graph (BFS / Dijkstra). | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 18 |
 | **Google** | Software Engineer | Coding | Generate sequential license plates, then extend your solution as the interviewer adds follow-up requirements that make the approach more flexible. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 17 |
