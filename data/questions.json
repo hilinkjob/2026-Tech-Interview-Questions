@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -526,6 +526,71 @@
       "source_url": "https://www.aced.io/guides/nvidia-software-engineer-interview/experiences",
       "source_title": "Nvidia Software Engineer Interview Experiences (2026) - Aced",
       "date_added": "Dec 19"
+    },
+    {
+      "id": "swe-14",
+      "role": "swe",
+      "company": "Microsoft",
+      "track": "Software Engineer",
+      "round": "System Design",
+      "question": "Design a system that uses sampled production requests to detect behavioral differences in a candidate build before it receives live traffic: sample real production requests, replay the same requests against the old version and the new version, compare the responses and execution results on both sides, and flag behavior changes or potential bugs before the new version goes live.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/microsoft-system-design-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-rate-limiter-lru-cache-and-a-traffic-replay-design",
+      "source_title": "Microsoft Software Engineer Interview Experience: Rate Limiter, LRU Cache and a Traffic Replay Design | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "swe-15",
+      "role": "swe",
+      "company": "Meta",
+      "track": "Backend Engineer",
+      "round": "Coding",
+      "question": "Broken parts detection: given daily snapshots of the serial-numbered parts plugged into network devices ({day -> {device -> set of serials}}), find the broken parts that need to be returned to the vendor; a part moved to another device by a technician is not broken, and a device missing from a day's snapshot only means no data was collected. Follow-ups: what the service reports if it only wakes up on a random day, counting a part as broken only after it has been gone for K days, and what strategy you would use as the service owner.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/meta-software-engineer-interview/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/meta-backend-engineer-interview-experience-finding-broken-parts-from-daily-device-snapshots",
+      "source_title": "Meta Backend Engineer Interview Experience: Finding Broken Parts From Daily Device Snapshots | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "data-11",
+      "role": "data",
+      "company": "Harvey",
+      "track": "Data Scientist",
+      "round": "Product / Metrics Case",
+      "question": "An AI memory feature has been created: how do you measure its effectiveness? Follow-ups: memory creation goes up 20% but memory per user has not gone up, how would you investigate; the thumbs-up rate for responses has gone up but memory use is flat, what is your hypothesis; and the PM wants to use memory used as the success metric, how would you argue your position?",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/harvey-data-scientist-interview-experience-ai-memory-metrics-and-a-request-to-repeat-the-first-round",
+      "source_title": "Harvey Data Scientist Interview Experience: AI Memory Metrics and a Request to Repeat the First Round | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "data-12",
+      "role": "data",
+      "company": "PlayStation",
+      "track": "Data Scientist",
+      "round": "Experiment Design",
+      "question": "A homepage banner is meant to increase sales or run a promotion, and the product team decides to use ARPU to measure success: how would you set up the experiment? Follow-ups: how to calculate ARPU, secondary and guardrail metrics, whether to launch if the primary metric and guardrails move in different directions, which statistical test to use for ARPU vs. a percentage metric when ARPU is skewed by heavy spenders, and how to explain an overall negative ARPU that shows positive lift in every individual region.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/playstation-data-scientist-interview-experience-discount-sql-and-a-banner-experiment-with-conflicting-arpu",
+      "source_title": "Playstation Data Scientist Interview Experience: Discount SQL and a Banner Experiment with Conflicting ARPU | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "ml-09",
+      "role": "ml",
+      "company": "Upstart",
+      "track": "Applied Scientist",
+      "round": "Simulation / Coding",
+      "question": "Book genre rating simulation: a system with 10 genres picks one genre each day, and a provided function returns a rating drawn from a normal distribution (clipped to 0-10) whose parameters are unknown for each genre. Task 1: over N = 1000 days, compute the cumulative total of the ratings drawn and maintain each genre's pick count and average rating. Task 2: choose a strategy that maximizes the cumulative rating over the 1000 days, then write a Monte Carlo simulation to check it.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-a-book-genre-rating-simulation-and-a-quick-rejection",
+      "source_title": "Upstart Applied Scientist Interview Experience: A Book Genre Rating Simulation and a Quick Rejection | PracHub",
+      "date_added": "Dec 20"
     }
   ]
 }
