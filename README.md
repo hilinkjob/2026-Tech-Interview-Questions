@@ -41,10 +41,12 @@ This repository is updated **every day**. Latest addition: **Dec 19, 2026** — 
 ---
 
 > [!NOTE]
-> ⏳ **Only interview questions curated in the last 14 days are highlighted here.** This list is the tip of the iceberg: for full company-by-company interview guides, round breakdowns and more real questions, visit the [Linkjob AI interview guides](https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=repo_guides&utm_campaign=tech_interview_questions).
+> Only interview questions added in the last 7 days are listed due to capacity constraints.
+>
+> For a complete list, click the following link below:
 
 <p align="center">
-  <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=repo_guides&utm_campaign=tech_interview_questions">
+  <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=full_list&utm_campaign=tech_interview_questions">
     <img src="./static/img/full-guides-cta.svg" alt="See all interview guides on Linkjob.ai" width="560">
   </a>
 </p>
