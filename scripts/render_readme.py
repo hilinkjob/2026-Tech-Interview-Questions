@@ -4,12 +4,16 @@
 README.md keeps <!-- TABLE_START --> / <!-- TABLE_END --> around the role
 tables. The same run also refreshes the Browse by Role bar, Daily Update Log,
 and FAQ (their own markers) and rewrites roles/{swe,data,pm,ml}.md.
+Displayed tables include only questions whose date_added falls within the
+7 calendar days ending on generated_at, inclusive. Older questions stay in
+data/questions.json and still appear in the Daily Update Log.
 
 Usage:  python3 scripts/render_readme.py [--check]
   --check : verify every related_guide URL exists in data/linkjob_blogs.json
             with HTTP 200 and exit non-zero otherwise (no write).
 """
 import json, os, sys
+from datetime import date, datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUESTIONS = os.path.join(ROOT, "data", "questions.json")
@@ -30,6 +34,8 @@ ROLE_HEADINGS = {
 }
 CTA_TEXT = "Real-Time AI Interview Assistant by Linkjob.ai"
 FAQ_URL = "https://www.linkjob.ai/?utm_source=github&utm_medium=faq&utm_campaign=general"
+FULL_LIST_URL = "https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=full_list&utm_campaign=tech_interview_questions"
+DISPLAY_WINDOW_DAYS = 7
 MONTHS = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
 
 
@@ -37,12 +43,57 @@ def esc(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
-def date_key(d):
+def parse_generated_at(data):
+    raw = (data.get("generated_at") or "2026-01-01")[:10]
+    return datetime.strptime(raw, "%Y-%m-%d").date()
+
+
+def parse_date_added(date_added, generated):
+    try:
+        mon, day = date_added.split()
+        month = MONTHS[mon]
+        candidate = date(generated.year, month, int(day))
+    except Exception:
+        return None
+    if candidate > generated:
+        try:
+            previous = date(generated.year - 1, month, int(day))
+        except ValueError:
+            return candidate
+        if previous <= generated:
+            return previous
+    return candidate
+
+
+def date_key(d, generated=None):
+    if generated is not None:
+        parsed = parse_date_added(d, generated)
+        if parsed is not None:
+            return parsed.toordinal()
     try:
         mon, day = d.split()
         return (MONTHS.get(mon, 0), int(day))
     except Exception:
-        return (0, 0)
+        return 0 if generated is not None else (0, 0)
+
+
+def in_display_window(question, generated):
+    added = parse_date_added(question.get("date_added", ""), generated)
+    if added is None:
+        return False
+    start = generated - timedelta(days=DISPLAY_WINDOW_DAYS - 1)
+    return start <= added <= generated
+
+
+def displayed_questions(data):
+    generated = parse_generated_at(data)
+    return [q for q in data["questions"] if in_display_window(q, generated)]
+
+
+def with_displayed(data):
+    shown = dict(data)
+    shown["questions"] = displayed_questions(data)
+    return shown
 
 
 def with_utm(url, role):
@@ -73,17 +124,19 @@ def question_table(rows, role):
 
 
 def role_rows(data, role):
+    generated = parse_generated_at(data)
     return sorted(
         [q for q in data["questions"] if q["role"] == role],
-        key=lambda q: date_key(q["date_added"]),
+        key=lambda q: date_key(q["date_added"], generated),
         reverse=True,
     )
 
 
 def build_block(data):
     qs = data["questions"]
+    generated = parse_generated_at(data)
     out = []
-    latest = max((q["date_added"] for q in qs), key=date_key, default="")
+    latest = max((q["date_added"] for q in qs), key=lambda d: date_key(d, generated), default="")
     counts = {r: sum(1 for q in qs if q["role"] == r) for r in ROLE_ORDER}
     out.append(f"<p align=\"center\"><sub>Last updated: <b>{latest}, 2026</b> · {len(qs)} questions · "
                + " · ".join(f"{r.upper()} {counts[r]}" for r in ROLE_ORDER) + "</sub></p>")
@@ -124,7 +177,8 @@ def build_update_log(data, latest, year):
     for q in data["questions"]:
         bucket = by_date.setdefault(q["date_added"], {r: 0 for r in ROLE_ORDER})
         bucket[q["role"]] += 1
-    dates = sorted(by_date, key=date_key, reverse=True)
+    generated = parse_generated_at(data)
+    dates = sorted(by_date, key=lambda d: date_key(d, generated), reverse=True)
     latest_counts = by_date[latest]
     latest_total = sum(latest_counts[r] for r in ROLE_ORDER)
     breakdown = " · ".join(f"{r.upper()} {latest_counts[r]}" for r in ROLE_ORDER)
@@ -342,8 +396,9 @@ def validate(data, year, latest):
     if len(browse_rows) != 2 or len(browse_rows[1]) != len(ROLE_ORDER):
         errors.append("browse bar is missing role links or counts")
     else:
+        shown = displayed_questions(data)
         for role, label, count_cell in zip(ROLE_ORDER, browse_rows[0], browse_rows[1]):
-            n = sum(1 for q in data["questions"] if q["role"] == role)
+            n = sum(1 for q in shown if q["role"] == role)
             if f"./roles/{role}.md" not in label or count_cell != f"{n} questions":
                 errors.append(f"browse bar count for {role} is {count_cell!r}, expected {n} questions")
     if f"{year} North America tech interview questions" not in readme:
@@ -352,9 +407,22 @@ def validate(data, year, latest):
         errors.append("FAQ Linkjob URL missing")
     if "utm_medium=repo&utm_campaign=tech_interview_questions" not in readme:
         errors.append("primary README CTA was dropped")
+    if "Only interview questions added in the last 7 days are listed due to capacity constraints." not in readme:
+        errors.append("README is missing the 7-day capacity notice")
+    if "For a complete list, click the following link below:" not in readme:
+        errors.append("README is missing the complete-list notice")
+    if FULL_LIST_URL not in readme:
+        errors.append("README complete-list image is missing the full_list URL")
+    generated = parse_generated_at(data)
+    shown = displayed_questions(data)
+    shown_ids = {q["id"] for q in shown}
+    for q in data["questions"]:
+        in_window = q["id"] in shown_ids
+        if in_window != in_display_window(q, generated):
+            errors.append(f"display window mismatch for {q['id']}")
     if block.count("<details open>") != 1 or block.count("</details>") != len(ROLE_ORDER):
         errors.append("role <details> blocks were not preserved")
-    dates = sorted({q["date_added"] for q in data["questions"]}, key=date_key, reverse=True)
+    dates = sorted({q["date_added"] for q in data["questions"]}, key=lambda d: date_key(d, generated), reverse=True)
     if not log or f"**{latest}, {year}**" not in log:
         errors.append("update log is missing the latest date")
     log_rows = [split_row(ln) for ln in log.splitlines() if ln.startswith("| ") and "Date added" not in ln and "---" not in ln]
@@ -381,8 +449,9 @@ def validate(data, year, latest):
         if not got or got[0] != sum(expected) or got[1] != expected:
             errors.append(f"update log counts for {d} are {got}, expected {(sum(expected), expected)}")
     resolve_targets(README, readme, errors)
+    display_data = with_displayed(data)
     for role in ROLE_ORDER:
-        rows = role_rows(data, role)
+        rows = role_rows(display_data, role)
         page_path = os.path.join(ROLES_DIR, f"{role}.md")
         if not os.path.isfile(page_path):
             errors.append(f"missing roles/{role}.md")
@@ -419,6 +488,8 @@ def validate(data, year, latest):
             if len(cols) != 7:
                 errors.append(f"roles/{role}.md row for {q['id']} has {len(cols)} columns")
                 continue
+            if not in_display_window(q, generated):
+                errors.append(f"displayed row {q['id']} is outside the 7-day window")
             if render_row(q, role) not in page or render_row(q, role) not in block:
                 errors.append(f"row for {q['id']} drifted from the shared table renderer")
             if q.get("related_guide"):
@@ -431,6 +502,10 @@ def validate(data, year, latest):
             parsed_dates.append(cols[6])
         if parsed_dates != [q["date_added"] for q in rows]:
             errors.append(f"roles/{role}.md is not sorted newest first")
+        hidden = [q for q in data["questions"] if q["role"] == role and q["id"] not in shown_ids]
+        for q in hidden:
+            if render_row(q, role) in page or render_row(q, role) in block:
+                errors.append(f"row for {q['id']} is outside the 7-day window but still displayed")
         resolve_targets(page_path, page, errors)
     for err in errors:
         print("INVALID:", err)
@@ -451,9 +526,11 @@ def main():
     readme = open(README, encoding="utf-8").read()
     if readme.count(START) != 1 or readme.count(END) != 1:
         sys.exit("README.md must contain exactly one TABLE_START and one TABLE_END marker")
-    counts = {r: sum(1 for q in data["questions"] if q["role"] == r) for r in ROLE_ORDER}
-    latest = max((q["date_added"] for q in data["questions"]), key=date_key, default="")
-    year = (data.get("generated_at") or "2026-01-01")[:4]
+    generated = parse_generated_at(data)
+    display_data = with_displayed(data)
+    counts = {r: sum(1 for q in display_data["questions"] if q["role"] == r) for r in ROLE_ORDER}
+    latest = max((q["date_added"] for q in data["questions"]), key=lambda d: date_key(d, generated), default="")
+    year = str(generated.year)
 
     readme = upsert(
         readme, BROWSE_START, BROWSE_END, build_browse(data, counts),
@@ -470,16 +547,16 @@ def main():
     )
     pre, rest = readme.split(START, 1)
     _, post = rest.split(END, 1)
-    readme = pre + START + "\n" + build_block(data) + END + post
+    readme = pre + START + "\n" + build_block(display_data) + END + post
 
     os.makedirs(ROLES_DIR, exist_ok=True)
     for role in ROLE_ORDER:
         path = os.path.join(ROLES_DIR, f"{role}.md")
         with open(path, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(build_role_page(data, role, latest, year))
+            fh.write(build_role_page(display_data, role, latest, year))
     with open(README, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(readme)
-    print(f"README.md updated: {len(data['questions'])} questions rendered")
+    print(f"README.md updated: {len(display_data['questions'])} of {len(data['questions'])} stored questions rendered")
     for role in ROLE_ORDER:
         print(f"roles/{role}.md updated: {counts[role]} questions")
     if not validate(data, year, latest):
