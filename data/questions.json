@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -591,6 +591,71 @@
       "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-a-book-genre-rating-simulation-and-a-quick-rejection",
       "source_title": "Upstart Applied Scientist Interview Experience: A Book Genre Rating Simulation and a Quick Rejection | PracHub",
       "date_added": "Dec 20"
+    },
+    {
+      "id": "swe-16",
+      "role": "swe",
+      "company": "Rubrik",
+      "track": "Software Engineer",
+      "round": "DSA",
+      "question": "Threat-score log: given a log of words and a dictionary of sensitive words, each with a threat score, score a normal word by an exact dictionary match (0 if there is none). A word that starts with # is a hash word, where # matches any number of characters including zero, and it takes the highest score among the sensitive words it matches. Return the maximum possible threat score, the sum of the scores of all words in the log. Example: log = [\"password\", \"crossword\", \"#word\", \"#rd\", \"#ard\", \"sword\"] with scores password 10, crossword 3, sword 1, lard 4 gives 38. A reverse trie that stores the maximum score through each node is the suggested approach.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/rubrik-software-engineer-interview-experience-a-reverse-trie-for-threat-scores-then-one-reader-and-multiple-writers",
+      "source_title": "Rubrik Software Engineer Interview Experience: A Reverse Trie for Threat Scores, Then One Reader and Multiple Writers | PracHub",
+      "date_added": "Dec 21"
+    },
+    {
+      "id": "swe-17",
+      "role": "swe",
+      "company": "Stripe",
+      "track": "Software Engineer",
+      "round": "Coding",
+      "question": "Print a monthly calendar without date libraries: given a year, month, and day, return the day of the week, knowing that January 1, 1900 was a Monday, without using built-in date or time libraries. Follow-ups: handle leap years (divisible by 4 and not by 100, or divisible by 400), then print the calendar for a given year and month. Center \"MonthName Year\" in a 27-character field, print the header Sun Mon Tue Wed Thu Fri Sat, and print each week on its own line with each date right-aligned in a three-character cell and cells separated by one space, showing only dates in that month, with weeks starting on Sunday.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/stripe-coding-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/stripe-software-engineer-interview-experience-printing-a-monthly-calendar-without-date-libraries",
+      "source_title": "Stripe Software Engineer Interview Experience: Printing a Monthly Calendar Without Date Libraries | PracHub",
+      "date_added": "Dec 21"
+    },
+    {
+      "id": "data-13",
+      "role": "data",
+      "company": "Meta",
+      "track": "Senior Data Engineer (IC6)",
+      "round": "Phone Screen",
+      "question": "Online grocery app phone screen: given rows of item, department, and price, find the department with the highest average price and return that department with its average. Follow-ups: design a leadership dashboard and choose its metrics, show on the dashboard whether a launched feature was a success, write out the tables and columns for the data model, and design the pipeline from raw data ingestion to serving. SQL: with purchases, products, departments, and stores, a popular product is one whose revenue today is at least twice its historical average daily revenue excluding today; return the names of the top five departments in descending order of how many popular products they have today.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/meta-senior-data-engineer-interview-experience-all-new-questions-again-this-time-on-a-grocery-app-at-ic6",
+      "source_title": "Meta Senior Data Engineer Interview Experience: All New Questions Again, This Time on a Grocery App at IC6 | PracHub",
+      "date_added": "Dec 21"
+    },
+    {
+      "id": "ml-10",
+      "role": "ml",
+      "company": "Apple",
+      "track": "Machine Learning Engineer (New Grad)",
+      "round": "Technical Screen + Onsite",
+      "question": "Video computer vision loop: in the technical screen, check whether a node exists in a complete binary tree and then count the nodes, with O(log n) and O(log^2 n) approaches expected. Onsite problems included generating random points, applying a simple scaling and translation, and fitting a plane to the points; given a camera's intrinsic and extrinsic parameters, deciding whether the camera can see a 3D point; serializing and deserializing a binary tree; implementing 3D Gaussian Splatting rasterization, including sorting and calculating the opacity at a pixel; and a product design question on how to use Apple products to figure out what size shoes someone wears.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/",
+      "related_guide_match": "company+role",
+      "source_url": "https://prachub.com/interview-experiences/apple-new-grad-machine-learning-engineer-interview-experience-seven-video-computer-vision-interviews-with-barely-a-break",
+      "source_title": "Apple New Grad Machine Learning Engineer Interview Experience: Seven Video Computer Vision Interviews With Barely a Break | PracHub",
+      "date_added": "Dec 21"
+    },
+    {
+      "id": "ml-11",
+      "role": "ml",
+      "company": "Upstart",
+      "track": "Applied Scientist",
+      "round": "Technical Screen",
+      "question": "Particle decay: each of 100 independent particles has a 1/2 chance of decaying each day. Compute the probability that at least one particle is still present after ten days, then write code to simulate it. Follow-up: the daily decay probability is a random variable drawn from U(0, 1), shared by all particles and redrawn each day. Does the probability that at least one particle survives ten days go up or down? Then code that simulation too.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/upstart-applied-scientist-interview-experience-what-happens-when-100-particles-share-a-random-daily-decay-probability",
+      "source_title": "Upstart Applied Scientist Interview Experience: What Happens When 100 Particles Share a Random Daily Decay Probability? | PracHub",
+      "date_added": "Dec 21"
     }
   ]
 }
