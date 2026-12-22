@@ -8,7 +8,7 @@
   </a>
 </p>
 
-**6 questions** for Product Management (PM) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 21, 2026**.
+**5 questions** for Product Management (PM) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 22, 2026**.
 
 ## Product Management (PM) Questions
 
@@ -19,7 +19,6 @@
 | **Meta** | Product Manager | Product Sense | Design a travel product for Facebook: cover the business case, user pain points and tradeoffs, and justify which users and solutions you prioritize. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 17 |
 | **Meta** | Product Manager | Execution / Metrics | Investigate a 20% drop in ad revenue: pick the metrics you would look at, diagnose the cause, and explain what you would do next. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
 | **Airbnb** | Product Manager | Product Sense | How would you grow Airbnb's Experiences vertical? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 16 |
-| **Airbnb** | Product Manager | Execution / Metrics | If bookings drop by 10%, what do you do? | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 15 |
 
 <p align="center">
   <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=role_footer&utm_campaign=pm">
