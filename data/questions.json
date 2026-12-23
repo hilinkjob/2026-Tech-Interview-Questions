@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -721,6 +721,71 @@
       "source_url": "https://prachub.com/interview-experiences/zoox-machine-learning-engineer-interview-experience-phone-screen-with-ml-fundamentals-and-vectorized-pytorch",
       "source_title": "Zoox Machine Learning Engineer Interview Experience: Phone Screen With ML Fundamentals and Vectorized PyTorch | PracHub",
       "date_added": "Dec 22"
+    },
+    {
+      "id": "swe-21",
+      "role": "swe",
+      "company": "ByteDance",
+      "track": "Senior Software Engineer (PICO, San Jose)",
+      "round": "Technical Screen",
+      "question": "Two technical screen whiteboard problems: (1) given 3D coordinates (x, y, z) of a line segment AB and an off-line point P, find the perpendicular distance from P to AB; (2) in C++, given a binary tree with weighted edges, implement a function to find the distance between any two nodes.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/tiktok-interview-process/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/bytedance-senior-software-engineer-interview-experience-hr-said-no-coding-then-i-spent-about-25-minutes-writing-cplusplus-for-pico",
+      "source_title": "ByteDance Senior Software Engineer Interview Experience: HR Said No Coding, Then I Spent About 25 Minutes Writing C++ for PICO | PracHub",
+      "date_added": "Dec 23"
+    },
+    {
+      "id": "data-15",
+      "role": "data",
+      "company": "ByteDance",
+      "track": "Senior Data Scientist (TikTok)",
+      "round": "Technical Screen",
+      "question": "Design an executive dashboard for TikTok's one-to-one messaging feature — which metrics would you choose? Plus a SQL screen testing multi-condition filtering and join semantics (LEFT JOIN + WHERE behaving as INNER JOIN, and ON vs. USING).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/tiktok-interview-process/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/bytedance-senior-data-scientist-interview-experience-sql-filters-and-one-to-one-messaging-metrics",
+      "source_title": "ByteDance Senior Data Scientist Interview Experience: SQL Filters and One-to-One Messaging Metrics | PracHub",
+      "date_added": "Dec 23"
+    },
+    {
+      "id": "pm-09",
+      "role": "pm",
+      "company": "Google",
+      "track": "Product Manager",
+      "round": "Behavioral / AI Workflow",
+      "question": "How have you adopted AI in your product management workflows? Walk through concrete examples of how you used AI tools and the impact.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role",
+      "source_url": "https://www.tryexponent.com/questions?company=google&role=pm",
+      "source_title": "Google Product Manager Interview Questions (Updated Dec 2026) - Aced (formerly Exponent)",
+      "date_added": "Dec 23"
+    },
+    {
+      "id": "pm-10",
+      "role": "pm",
+      "company": "Palantir",
+      "track": "Product Manager",
+      "round": "Behavioral / Execution",
+      "question": "How did you define the MVP for a product initiative to ensure it was viable while staying small enough to ship quickly?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role",
+      "source_url": "https://prepfully.com/interview-questions/palantir/product-manager",
+      "source_title": "Palantir PM interview questions (2026 list) - Prepfully",
+      "date_added": "Dec 23"
+    },
+    {
+      "id": "ml-13",
+      "role": "ml",
+      "company": "LinkedIn",
+      "track": "Senior Machine Learning Engineer",
+      "round": "ML System Design",
+      "question": "Design an ad recommendation system for LinkedIn. In the hiring manager round, explain how to use LLMs to improve an existing traditional multi-stage ranking system, including follow-ups on reducing memory, latency, and cost for generative recommendation.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-ads-system-design-coding-with-ai-and-an-ml-fundamentals-round",
+      "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience: Ads System Design, Coding with AI and an ML Fundamentals Round | PracHub",
+      "date_added": "Dec 23"
     }
   ]
 }
