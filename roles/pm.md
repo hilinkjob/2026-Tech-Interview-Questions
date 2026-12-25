@@ -8,17 +8,17 @@
   </a>
 </p>
 
-**5 questions** for Product Management (PM) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 24, 2026**.
+**5 questions** for Product Management (PM) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 25, 2026**.
 
 ## Product Management (PM) Questions
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Stripe** | Product Manager | Product Sense / Product Strategy | How would you solve the problem of shoplifting and errors in automated stores? | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 25 |
 | **Meta** | Product Manager | Product Design / Product Sense | How would you use LinkedIn data to identify industries for someone changing careers? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 24 |
 | **Google** | Product Manager | Behavioral / AI Workflow | How have you adopted AI in your product management workflows? Walk through concrete examples of how you used AI tools and the impact. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
 | **Palantir** | Product Manager | Behavioral / Execution | How did you define the MVP for a product initiative to ensure it was viable while staying small enough to ship quickly? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 23 |
 | **Microsoft** | Principal Product Manager | Product Strategy & Design | Choose a product you like, explain how you would change or improve it, and lay out how you would drive revenue from those changes; paired with behavioral deep dives on shifting product strategy and prioritization. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 19 |
-| **Google** | Product Manager | Product Case | Live product case: improve onboarding for a scheduling app — segment users, map funnel drop-offs, prioritize interventions, define success metrics, and defend product tradeoffs under pushback. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 18 |
 
 <p align="center">
   <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=role_footer&utm_campaign=pm">
