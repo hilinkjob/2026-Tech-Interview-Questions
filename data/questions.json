@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -955,6 +955,58 @@
       "source_url": "https://prachub.com/interview-experiences/uber-machine-learning-engineer-interview-experience-virtual-onsite-with-a-trip-log-coding-round-and-a-bingo-card-generator",
       "source_title": "Uber Machine Learning Engineer Interview Experience: Virtual Onsite with a Trip Log Coding Round and a Bingo Card Generator | PracHub",
       "date_added": "Dec 26"
+    },
+    {
+      "id": "swe-26",
+      "role": "swe",
+      "company": "Google",
+      "track": "Software Engineer (L4)",
+      "round": "Onsite (Coding x2)",
+      "question": "Two 45-minute L4 onsite coding rounds: (1) given a shift schedule of [name, start, end] entries, return the merged schedule as time intervals listing everyone on shift during each interval (e.g., Mary 10-40 and John 30-50 -> Mary 10-30, Mary+John 30-40, John 40-50; clarify whether to include gaps); and (2) LeetCode 1101 (earliest moment everyone becomes friends) with follow-ups adding an unfriend operation and limiting the distance between any two people to at most k.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-l4-interview-experience/",
+      "related_guide_match": "company+level (Google L4 guide)",
+      "source_url": "https://prachub.com/interview-experiences/google-software-engineer-interview-experience-merging-shifts-and-handling-an-unfriend-follow-up-in-the-l4-onsite",
+      "source_title": "Google Software Engineer Interview Experience: Merging Shifts and Handling an Unfriend Follow-Up in the L4 Onsite | PracHub",
+      "date_added": "Dec 27"
+    },
+    {
+      "id": "data-19",
+      "role": "data",
+      "company": "Circle",
+      "track": "Data Scientist",
+      "round": "Technical Screen (SQL)",
+      "question": "SQL screen on three tables (transactions, users, and asset decimal places): (1) calculate each account's net flow, adding inflows and subtracting outflows, converting BIGINT timestamps to DATETIME in MySQL and matching the expected output to exactly two decimal places; and (2) after a switch to PostgreSQL, compute the time elapsed in days between each account's first and last transactions.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/circle-codesignal-test/",
+      "related_guide_match": "company (assessment guide)",
+      "source_url": "https://prachub.com/interview-experiences/circle-data-scientist-interview-experience-a-switch-from-mysql-to-postgresql-between-questions",
+      "source_title": "Circle Data Scientist Interview Experience: A Switch from MySQL to PostgreSQL Between Questions | PracHub",
+      "date_added": "Dec 27"
+    },
+    {
+      "id": "pm-14",
+      "role": "pm",
+      "company": "Airbnb",
+      "track": "Product Manager",
+      "round": "Analytical / Technical",
+      "question": "How would you factor in the cost of labor for installing hardware across SF?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/airbnb/product-manager",
+      "source_title": "Airbnb PM: 2026 interview questions - Prepfully",
+      "date_added": "Dec 27"
+    },
+    {
+      "id": "ml-17",
+      "role": "ml",
+      "company": "Pinterest",
+      "track": "Machine Learning Engineer",
+      "round": "Technical Screen (Coding / ML Fundamentals)",
+      "question": "One-hour phone screen: (1) given a dictionary mapping group ids to elements (an element can appear in several groups), write a class that tells whether two elements are connected directly or through chains of shared groups; and (2) ML basics: explain bias vs. variance, whether vanishing gradients are more likely in shallow or later layers, and what logistic regression is.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/pinterest-codesignal-prep-experience-strategies-2025/",
+      "related_guide_match": "company (coding assessment guide)",
+      "source_url": "https://prachub.com/interview-experiences/pinterest-machine-learning-engineer-interview-experience-phone-screen-with-a-group-and-element-connectivity-problem",
+      "source_title": "Pinterest Machine Learning Engineer Interview Experience: Phone Screen with a Group and Element Connectivity Problem | PracHub",
+      "date_added": "Dec 27"
     }
   ]
 }
