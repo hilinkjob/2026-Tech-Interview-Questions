@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -1059,6 +1059,45 @@
       "source_url": "https://prachub.com/interview-experiences/linkedin-staff-machine-learning-engineer-interview-experience-five-onsite-rounds-rejected-after-a-chaotic-system-design",
       "source_title": "LinkedIn Staff Machine Learning Engineer Interview Experience: Five Onsite Rounds, Rejected After a Chaotic System Design | PracHub",
       "date_added": "Dec 28"
+    },
+    {
+      "id": "swe-28",
+      "role": "swe",
+      "company": "Uber",
+      "track": "Software Engineer",
+      "round": "Technical Screen (Coding)",
+      "question": "60-minute coding screen: Uber Eats collects restaurant listings from Uber Eats, DoorDash and Grubhub, and the same physical restaurant can appear once per app or even twice on the same app with slightly different names and coordinates. Given helpers for name similarity (word-level Jaccard score, 0-100) and haversine distance in meters, implement group_stores(stores, name_threshold, max_distance_m) that groups the listings so each group is one real-world restaurant (two listings match when their names are similar enough and they are within the distance threshold). Follow-up: how would you optimize it for a very large number of restaurants?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/uber-coding-interview/",
+      "related_guide_match": "company+topic",
+      "source_url": "https://prachub.com/interview-experiences/uber-software-engineer-interview-experience-matching-uber-eats-doordash-and-grubhub-listings-for-the-same-restaurant",
+      "source_title": "Uber Software Engineer Interview Experience: Matching Uber Eats, DoorDash and Grubhub Listings for the Same Restaurant | PracHub",
+      "date_added": "Dec 29"
+    },
+    {
+      "id": "data-21",
+      "role": "data",
+      "company": "PlayStation",
+      "track": "Product Analyst",
+      "round": "Final Rounds (Behavioral, Product Case, Presentation)",
+      "question": "Three final rounds: (1) behavioral with the VP of Analytics on how you move a project forward, what you do when you hit obstacles, how you handle disagreements, and what kind of onboarding helps you get up to speed; (2) product case with a search-team PM: if metrics point in different directions - subscription revenue goes up but search volume goes down - do you launch? And lifetime value is the company's north star metric, but an experiment barely moved it up - how do you interpret that?; (3) a self-prepared 45-minute presentation plus Q&A, given in the office.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/playstation-product-analyst-interview-experience-two-virtual-rounds-and-a-trip-to-the-office-to-present",
+      "source_title": "PlayStation Product Analyst Interview Experience: Two Virtual Rounds and a Trip to the Office to Present | PracHub",
+      "date_added": "Dec 29"
+    },
+    {
+      "id": "pm-16",
+      "role": "pm",
+      "company": "Spotify",
+      "track": "Product Manager",
+      "round": "Problem Solving / Product Design",
+      "question": "How would you design a crisis management app for local neighborhoods during a power outage?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prepfully.com/interview-questions/spotify/product-manager",
+      "source_title": "Spotify PM interview questions - 2026 list - Prepfully",
+      "date_added": "Dec 29"
     }
   ]
 }
