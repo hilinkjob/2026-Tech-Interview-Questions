@@ -1132,8 +1132,8 @@
       "track": "Software Engineer (Inference)",
       "round": "Technical Interview (ML Inference, No Coding)",
       "question": "One-hour inference-team interview: after upgrading production to a new vLLM version, customers report worse performance the next day - which metrics do you check, and how do you reproduce and compare? Follow-ups: TTFT is unchanged but whole requests take longer, traffic, token counts and KV cache metrics (utilization, prefix cache hit rate, evictions) are unchanged - what next; how would you benchmark and profile the old and new engines side by side and read the PyTorch Profiler GPU traces when individual kernel timings look the same? Prep topics included GPU kernel compute- vs. memory-bound optimization, Tensor Core matmul estimates, FP8 vs. BF16 attention, validating FP8 quantization of a 70B model, million-token attention, and softmax stability.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/interview-questions/nvidia-deep-learning-interview/",
+      "related_guide_match": "topic (deep learning / GPU guide)",
       "source_url": "https://prachub.com/interview-experiences/coreweave-software-engineer-interview-experience-a-vllm-slowdown-and-the-gaps-between-tokens",
       "source_title": "CoreWeave Software Engineer Interview Experience: A vLLM Slowdown and the Gaps Between Tokens | PracHub",
       "date_added": "Dec 29"
@@ -1197,8 +1197,8 @@
       "track": "Data Scientist",
       "round": "Onsite",
       "question": "Four-round onsite: (1) behavioral with the CTO: if you had to give negative feedback to a cross-functional partner, how would you give it - what feedback did you give and why did you need to give it; (2) experiments: describe an experiment of your own and defend it layer by layer - which test to use, common problems in setting up an experiment, and how to handle or anticipate them; (3) product case: for a new feature that submits disputes to credit bureaus and handles them intelligently, how would you measure whether the feature is good (primary, secondary, and guardrail metrics), and how would you evaluate a new in-app banner users click through to file a dispute; (4) project deep dive with a senior interviewer from the technical team.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
       "source_url": "https://prachub.com/interview-experiences/kikoff-data-scientist-interview-experience-four-rounds-on-feedback-experiments-and-credit-disputes",
       "source_title": "Kikoff Data Scientist Interview Experience: Four Rounds on Feedback, Experiments, and Credit Disputes | PracHub",
       "date_added": "Dec 30"
@@ -1210,10 +1210,49 @@
       "track": "Machine Learning Engineer",
       "round": "Technical Screen",
       "question": "Round 1 screen for an engineering-heavy MLE role: besides SFT, have you worked on RLVR / GRPO, and what interesting reward hacking did you run into during post-training; walk through your most insightful retrieval / ranking project; which recommender architecture do you prefer or commonly use (e.g., two-tower), and what is the ratio of deep learning to traditional ML on your team; describe your stack - which databases you use, which continuous training and evaluation services and pipelines you built or needed to understand, your training and inference infra, GPUs and cloud provider, and whether you do inference engineering yourselves or have a dedicated team.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
       "source_url": "https://prachub.com/interview-experiences/outersignal-machine-learning-engineer-interview-experience-round-1-questions-on-post-training-and-recommender-systems",
       "source_title": "Outersignal Machine Learning Engineer Interview Experience: Round 1 Questions on Post-training and Recommender Systems | PracHub",
+      "date_added": "Dec 30"
+    },
+    {
+      "id": "swe-32",
+      "role": "swe",
+      "company": "Ripple",
+      "track": "Senior Staff Software Engineer",
+      "round": "Hiring Manager + OOD Coding",
+      "question": "Two-round process: (1) 30-minute hiring manager call: walk through the architecture of your most important project and its hardest part; give a high-level architecture for a system that handles financial crime; how do you handle a service that depends on multiple external services when some of them are unreliable; how do you handle cross-org priority misalignment, align multiple teams that disagree with your architecture, and define a multi-year architecture vision; (2) 1-hour OOD coding with the interviewer acting as a product manager: design a runnable program that calculates a risk score for a financial transaction from rules based on country, transaction_type, and amount, where the rules are subject to change and every score must stay between 0 and 100 - clarify requirements and focus on communication and tradeoffs.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-software-engineers/",
+      "related_guide_match": "role (SWE guide)",
+      "source_url": "https://prachub.com/interview-experiences/ripple-senior-staff-software-engineer-interview-experience-a-30-minute-hm-call-and-a-risk-score-ood-coding-round",
+      "source_title": "Ripple Senior Staff Software Engineer Interview Experience: A 30-Minute HM Call and a Risk Score OOD Coding Round | PracHub",
+      "date_added": "Dec 30"
+    },
+    {
+      "id": "pm-18",
+      "role": "pm",
+      "company": "Salesforce",
+      "track": "Associate Product Manager (APM)",
+      "round": "Behavioral",
+      "question": "APM process of three 30-minute conversations (recruiter phone screen, hiring manager video interview, team member video interview): describe a time you dealt with a difficult stakeholder. The rounds also probed how well you use AI in your work, how ready you are to keep learning, and whether you ground your decisions in data.",
+      "related_guide": "https://www.linkjob.ai/hub/how-to-prepare-for-salesforce-interview/",
+      "related_guide_match": "company (Salesforce interview guide)",
+      "source_url": "https://www.interviewquery.com/guides/salesforce-product-manager/experiences/41066",
+      "source_title": "Salesforce Product Manager interview experience (December 2026) | Interview Query",
+      "date_added": "Dec 30"
+    },
+    {
+      "id": "ml-22",
+      "role": "ml",
+      "company": "LinkedIn",
+      "track": "Senior Machine Learning Engineer (Software Engineer - AI)",
+      "round": "Onsite",
+      "question": "Five one-hour onsite rounds: (1) AI coding: a harder version of LeetCode 1478 - partition one-dimensional points to minimize the mean squared (L2) distance, which needs DP plus prefix sums and prefix sums of squares, and prove to the interviewer why L2 distance requires the mean rather than the median; follow-up: a simpler approach if the solution does not have to be optimal (k-means clustering); (2) an easy-to-medium coding question; (3) recommendation system design covering retrieval, ranking, features, samples, and offline/online metrics; (4) behavioral / manager round with resume project questions; (5) AI fundamentals on decision trees and neural networks. The phone screen was LeetCode 21 (merge two sorted lists) plus ML fundamentals such as overfitting/underfitting, dropout, and regularization.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-senior-machine-learning-engineer-interview-experience-five-onsite-rounds-and-an-offer",
+      "source_title": "LinkedIn Senior Machine Learning Engineer Interview Experience — Five Onsite Rounds and an Offer | PracHub",
       "date_added": "Dec 30"
     }
   ]
