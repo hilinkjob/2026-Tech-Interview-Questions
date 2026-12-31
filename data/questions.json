@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -1293,6 +1293,45 @@
       "source_url": "https://prachub.com/interview-experiences/roblox-intern-applied-scientist-interview-experience-pandas-groupby-and-a-kaggle-style-regression-task",
       "source_title": "Roblox Intern Applied Scientist Interview Experience: Pandas Groupby and a Kaggle-Style Regression Task | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "swe-34",
+      "role": "swe",
+      "company": "LinkedIn",
+      "track": "Staff Software Engineer",
+      "round": "Phone Screen + Five-Round Onsite",
+      "question": "Phone screen: behavioral questions (what would you do if you disagreed with product on the scope of the first version? how do you keep from becoming a bottleneck for others? an example of fixing a performance issue without adding machines), then coding Insert Delete GetRandom O(1), with a follow-up on handling sharding and consistency in production. Onsite: (1) coding: Max Stack, follow-up on thread safety and lock-granularity tradeoffs; (2) AI coding: inside a large codebase, write a four-part merge orchestrator that combines two data sources into one database for downstream use, judged on how you use AI to read, write and review code; (3) applied AI: building and maintaining LLM systems in production; (4) system design: an IP denylist that decides whether to allow or reject a request, given a black-box isMalicious API that takes about 30 seconds to return (async processing, queues, caching and eviction); (5) hiring manager: your hardest project, managing cross-team dependencies, and measuring impact.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/",
+      "related_guide_match": "company (LinkedIn SWE interview questions guide)",
+      "source_url": "https://prachub.com/interview-experiences/linkedin-staff-software-engineer-interview-experience-a-merge-orchestrator-and-a-30-second-ip-check-in-a-five-round-onsite",
+      "source_title": "LinkedIn Staff Software Engineer Interview Experience: A Merge Orchestrator and a 30-Second IP Check in a Five-Round Onsite | PracHub",
+      "date_added": "Dec 31"
+    },
+    {
+      "id": "data-25",
+      "role": "data",
+      "company": "Chime",
+      "track": "Data Scientist",
+      "round": "SQL Round + Virtual Onsite",
+      "question": "SQL round: given a users table (user ID, enrollment date, iOS or Android platform, web or mobile segment, operating cost) and a transactions table (transaction ID, date, amount), calculate day-seven (D7) retention, then rank the results with window functions and group them by platform. The virtual onsite had three parts: a cross-functional case study, a presentation using a deck prepared ahead of time, and an experimentation round.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/chime-data-scientist-interview-with-a-d7-retention-sql-exercise-f22113e45f1efc3f6764adf7",
+      "source_title": "Chime Data Scientist interview with a D7 retention SQL exercise | PracHub",
+      "date_added": "Dec 31"
+    },
+    {
+      "id": "pm-19",
+      "role": "pm",
+      "company": "Datadog",
+      "track": "Product Manager",
+      "round": "Four-Round Loop",
+      "question": "Four rounds: (1) hiring manager: behavioral questions plus a metrics-related scenario; (2) analytical: a metrics question about Datadog's products - how would you improve or create a dashboard for a Datadog product like Bits AI? (3) engineering collaboration: tradeoffs and product depth on products you built, e.g., why did you choose an API vs an MCP server? (4) technical: system design - how would you design a WhatsApp feed?",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prachub.com/interview-experiences/datadog-product-manager-four-round-interview-experience-34162",
+      "source_title": "Datadog Product Manager four-round interview experience | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
