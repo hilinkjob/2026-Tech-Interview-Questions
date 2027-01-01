@@ -1423,6 +1423,32 @@
       "source_url": "https://prachub.com/interview-experiences/bytedance-machine-learning-engineer-interview-experience-at-tiktok-usds-i-got-interrupted-for-coding-then-for-explaining-attention",
       "source_title": "ByteDance Machine Learning Engineer Interview Experience: At TikTok USDS I Got Interrupted for Coding, Then for Explaining Attention | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "data-27",
+      "role": "data",
+      "company": "Robinhood",
+      "track": "Senior Data Scientist",
+      "round": "Recruiter Screen + Technical/Product Interview",
+      "question": "Combined technical and product interview: answer a SQL joins question and walk through a project where you used data to make a decision. Product case on a hypothetical Robinhood product: reason about its return on investment and how you would test the idea with an A/B experiment. (Onsite: four rounds - Product Analytics, Product Jam, SQL and Python, and Experimentation.)",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/robinhood-senior-data-scientist-interview-with-sql-joins-and-a-product-roi-case-1099",
+      "source_title": "Robinhood Senior Data Scientist interview with SQL joins and a product ROI case | PracHub",
+      "date_added": "Jan 1"
+    },
+    {
+      "id": "pm-21",
+      "role": "pm",
+      "company": "Robinhood",
+      "track": "Product Manager",
+      "round": "Analytical + Product Sense + Team Presentation",
+      "question": "Analytical round: what metrics would you track for a Coinbase wallet? Product sense: evaluate Robinhood's prediction futures offering and walk through how you would research clearing and processing for those products at scale. Final round: present to the full team the project you are most proud of and your specific contributions.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prachub.com/interview-experiences/robinhood-product-manager-interview-on-wallet-metrics-and-prediction-markets-15244",
+      "source_title": "Robinhood product manager interview on wallet metrics and prediction markets | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
