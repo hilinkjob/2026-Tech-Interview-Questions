@@ -19,35 +19,36 @@ Each role has its own page listing every question, newest first. Counts update w
 
 | [Software Engineering (SWE)](./roles/swe.md) | [Data Science & Analytics (Data)](./roles/data.md) | [Product Management (PM)](./roles/pm.md) | [Machine Learning & AI (ML)](./roles/ml.md) |
 | :---: | :---: | :---: | :---: |
-| 12 questions | 10 questions | 9 questions | 11 questions |
+| 12 questions | 9 questions | 8 questions | 11 questions |
 <!-- BROWSE_END -->
 
 <!-- UPDATE_LOG_START -->
 ## Daily Update Log
 
-This repository is updated **every day**. Latest addition: **Dec 31, 2026** — 8 questions (SWE 2 · DATA 2 · PM 2 · ML 2).
+This repository is updated **every day**. Latest addition: **Jan 1, 2027** — 2 questions (SWE 1 · DATA 0 · PM 0 · ML 1).
 
 | Date added | New questions | SWE | Data | PM | ML |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **Dec 31, 2026** | **8** | 2 | 2 | 2 | 2 |
-| Dec 30, 2026 | 9 | 3 | 2 | 1 | 3 |
-| Dec 29, 2026 | 9 | 3 | 2 | 2 | 2 |
-| Dec 28, 2026 | 4 | 1 | 1 | 1 | 1 |
-| Dec 27, 2026 | 4 | 1 | 1 | 1 | 1 |
-| Dec 26, 2026 | 4 | 1 | 1 | 1 | 1 |
-| Dec 25, 2026 | 4 | 1 | 1 | 1 | 1 |
-| Dec 24, 2026 | 5 | 2 | 1 | 1 | 1 |
-| Dec 23, 2026 | 5 | 1 | 1 | 2 | 1 |
-| Dec 22, 2026 | 5 | 3 | 1 | 0 | 1 |
-| Dec 21, 2026 | 5 | 2 | 1 | 0 | 2 |
-| Dec 20, 2026 | 5 | 2 | 2 | 0 | 1 |
-| Dec 19, 2026 | 5 | 1 | 2 | 1 | 1 |
-| Dec 18, 2026 | 5 | 2 | 1 | 1 | 1 |
-| Dec 17, 2026 | 6 | 2 | 2 | 1 | 1 |
-| Dec 16, 2026 | 7 | 2 | 2 | 2 | 1 |
-| Dec 15, 2026 | 6 | 2 | 2 | 1 | 1 |
-| Dec 14, 2026 | 6 | 2 | 1 | 1 | 2 |
-| Dec 13, 2026 | 4 | 2 | 0 | 1 | 1 |
+| **Jan 1, 2027** | **2** | 1 | 0 | 0 | 1 |
+| Dec 31, 2027 | 8 | 2 | 2 | 2 | 2 |
+| Dec 30, 2027 | 9 | 3 | 2 | 1 | 3 |
+| Dec 29, 2027 | 9 | 3 | 2 | 2 | 2 |
+| Dec 28, 2027 | 4 | 1 | 1 | 1 | 1 |
+| Dec 27, 2027 | 4 | 1 | 1 | 1 | 1 |
+| Dec 26, 2027 | 4 | 1 | 1 | 1 | 1 |
+| Dec 25, 2027 | 4 | 1 | 1 | 1 | 1 |
+| Dec 24, 2027 | 5 | 2 | 1 | 1 | 1 |
+| Dec 23, 2027 | 5 | 1 | 1 | 2 | 1 |
+| Dec 22, 2027 | 5 | 3 | 1 | 0 | 1 |
+| Dec 21, 2027 | 5 | 2 | 1 | 0 | 2 |
+| Dec 20, 2027 | 5 | 2 | 2 | 0 | 1 |
+| Dec 19, 2027 | 5 | 1 | 2 | 1 | 1 |
+| Dec 18, 2027 | 5 | 2 | 1 | 1 | 1 |
+| Dec 17, 2027 | 6 | 2 | 2 | 1 | 1 |
+| Dec 16, 2027 | 7 | 2 | 2 | 2 | 1 |
+| Dec 15, 2027 | 6 | 2 | 2 | 1 | 1 |
+| Dec 14, 2027 | 6 | 2 | 1 | 1 | 2 |
+| Dec 13, 2027 | 4 | 2 | 0 | 1 | 1 |
 <!-- UPDATE_LOG_END -->
 
 ---
@@ -68,13 +69,14 @@ This repository is updated **every day**. Latest addition: **Dec 31, 2026** — 
 Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it, or open the matching page from [Browse by Role](#browse-by-role).
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 31, 2026</b> · 42 questions · SWE 12 · DATA 10 · PM 9 · ML 11</sub></p>
+<p align="center"><sub>Last updated: <b>Jan 1, 2027</b> · 40 questions · SWE 12 · DATA 9 · PM 8 · ML 11</sub></p>
 
 <details open>
 <summary><b>💻 Software Engineering (SWE)</b> — 12 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **OpenAI** | Software Engineer | Coding + System Design Phone Screens, Two-Day Onsite | Phone screen coding: a five-part plant infection grid simulation (neighbors in all eight directions): (1) how many days until the grid stabilizes; (2) add immune plants that act as walls; (3) plants recover D days after infection; (4) having K infected neighbors starts a countdown to death; (5) burn one row or column to minimize deaths. System design screen: payments with merchant holds passed upstream to the payment network and charges later sent in scheduled batches; what happens on a timeout, how do you know whether the charge went through, and where do you deduplicate? Onsite: follow graph with follow/unfollow, snapshots, who-followed-whom at a given snapshot, then ranked follow recommendations (with thorough unit tests); design a multiplayer typing race with error handling; project deep dive; behavioral: why OpenAI, AI safety, and disagreements with a PM. | [📖 Guide](https://www.linkjob.ai/interview-questions/openai-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Jan 1 |
 | **LinkedIn** | Staff Software Engineer | Phone Screen + Five-Round Onsite | Phone screen: behavioral questions (what would you do if you disagreed with product on the scope of the first version? how do you keep from becoming a bottleneck for others? an example of fixing a performance issue without adding machines), then coding Insert Delete GetRandom O(1), with a follow-up on handling sharding and consistency in production. Onsite: (1) coding: Max Stack, follow-up on thread safety and lock-granularity tradeoffs; (2) AI coding: inside a large codebase, write a four-part merge orchestrator that combines two data sources into one database for downstream use, judged on how you use AI to read, write and review code; (3) applied AI: building and maintaining LLM systems in production; (4) system design: an IP denylist that decides whether to allow or reject a request, given a black-box isMalicious API that takes about 30 seconds to return (async processing, queues, caching and eviction); (5) hiring manager: your hardest project, managing cross-team dependencies, and measuring impact. | [📖 Guide](https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 31 |
 | **Microsoft** | Software Engineer Intern (Summer 2027, Full-Stack) | Two Back-to-Back Virtual Onsites | VO1: deep resume dive (your impact and your role on the project) and how you use GenAI; coding: process a string and remove duplicates. VO2: behavioral questions on conflict and failure; coding: on a 3x3 board (a bit like Gomoku), determine whether there are three connected pieces, where adjacency counts in all eight directions (up, down, left, right and the diagonals). | [📖 Guide](https://www.linkjob.ai/interview-questions/microsoft-internship-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 31 |
 | **Plaid** | Software Engineer | Virtual Onsite | Virtual onsite: (1) system design: design ChatGPT, including conversation history and streaming replies; (2) AI coding: given a batch of credit card transactions as JSON, build the backend endpoint for a reporting dashboard feature (no UI) - Part 1: process the transaction JSON, wrap the data in an appropriate class and load it into the system; Part 2: add reporting features such as summaries and aggregations by category; (3) project / behavioral round; (4) hiring manager chat. | [📖 Guide](https://www.linkjob.ai/interview-questions/plaid-codesignal/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 30 |
@@ -86,12 +88,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 | **Amazon** | Software Engineer (SWE II) | Phone Screen + Virtual Onsite (Coding x3, System Design) | SWE II loop coded in a plain text editor with no code execution: phone screen on returning the K most viewed product IDs from a sequence of product views (like LeetCode 347, ties broken by ascending ID, follow-up to implement Quickselect); onsite coding rounds on (1) Two Sum returning all value pairs, with follow-ups allowing duplicates and allowing the sum to differ from the target by up to D, (2) case-insensitive keyword-prefix ad search that keeps each ad's highest matching score and returns the top ads by score (prefix part similar to LeetCode 1268), and (3) attending the maximum number of non-overlapping meetings and returning which ones (similar to LeetCode 435); plus a system design round for a popular-products ranking on the Amazon homepage with hundreds of millions of daily view events, a P99 latency of a few milliseconds, and no homepage slowdown if the service fails. | [📖 Guide](https://www.linkjob.ai/interview-questions/amazon-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 28 |
 | **Google** | Software Engineer (L4) | Onsite (Coding x2) | Two 45-minute L4 onsite coding rounds: (1) given a shift schedule of [name, start, end] entries, return the merged schedule as time intervals listing everyone on shift during each interval (e.g., Mary 10-40 and John 30-50 -> Mary 10-30, Mary+John 30-40, John 40-50; clarify whether to include gaps); and (2) LeetCode 1101 (earliest moment everyone becomes friends) with follow-ups adding an unfriend operation and limiting the distance between any two people to at most k. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-l4-interview-experience/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 27 |
 | **Vanta** | Senior Software Engineer | Virtual Onsite (System Design / Coding / AI Coding) | Five-round virtual onsite: (1) design a metrics pipeline for DAU/MAU, top viewed pages by URL, and subscription funnel conversion rate (fixed vs. tumbling windows, streaming, bitset, reconciliation); (2) implement a global line-level deduplication tool like uniq preserving order, both in-memory and out-of-core; and (3) AI-assisted coding extending a ~1,200-line document CRUD service with read/edit permissions and a tree-based sharing model where revoking a user revokes their entire subtree. | [📖 Guide](https://www.linkjob.ai/hub/how-to-use-ai-interview-co-pilot-in-system-design/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 26 |
-| **DoorDash** | Software Engineer | Onsite (System Design / AI Coding / Debugging) | Open-book virtual onsite loop: (1) design a food reviews and weekly rewards program for a food delivery app; (2) build a production-ready refund workflow for food delivery orders in an AI-assisted coding round; and (3) debug a 'Random Pick Dasher' service, covering dependency failures and production readiness. | [📖 Guide](https://www.linkjob.ai/interview-questions/doordash-hackerrank-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 25 |
 
 </details>
 
 <details>
-<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 10 questions</summary>
+<summary><b>📊 Data Science &amp; Analytics (Data)</b> — 9 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -104,12 +105,11 @@ Each table lists the company, role/track, interview round, a concise summary of 
 | **Capital One** | Senior Data Scientist (DS Manager) | Onsite (Business Case / Role Play) | Senior DS onsite: (1) business case: given a vegan burger's selling price and cost, compute the profit; then, given the previous price and cost, work out how many burgers must be sold at a 2:3 ratio to reach the previous profit level and how many to maintain the previous margin, and discuss which factors you would consider and what could make it fail; (2) role play: a store has a very long customer line - how would you solve it? | [📖 Guide](https://www.linkjob.ai/interview-questions/capital-one-codesignal-questions-preparation-tips-experience/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 28 |
 | **Circle** | Data Scientist | Technical Screen (SQL) | SQL screen on three tables (transactions, users, and asset decimal places): (1) calculate each account's net flow, adding inflows and subtracting outflows, converting BIGINT timestamps to DATETIME in MySQL and matching the expected output to exactly two decimal places; and (2) after a switch to PostgreSQL, compute the time elapsed in days between each account's first and last transactions. | [📖 Guide](https://www.linkjob.ai/interview-questions/circle-codesignal-test/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 27 |
 | **Databricks** | Data Engineer | Technical Assessment / Architecture Loop | Multi-stage data engineering loop: (1) complete 3–4 online PySpark and Spark SQL coding exercises; (2) walk solution architects through designing an end-to-end data pipeline from the ground up; and (3) troubleshoot Spark internals (including how spill works) alongside SQL and Spark performance-tuning scenarios. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 26 |
-| **Uber** | Data Scientist | Technical Screen / Onsite | Two-part technical loop: (1) write SQL aggregations computing grouped category means and answer applied A/B testing and causal inference questions focused on experiment design and statistical validity; (2) solve graph algorithm problems in a follow-up coding round. | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 25 |
 
 </details>
 
 <details>
-<summary><b>🧭 Product Management (PM)</b> — 9 questions</summary>
+<summary><b>🧭 Product Management (PM)</b> — 8 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -121,7 +121,6 @@ Each table lists the company, role/track, interview round, a concise summary of 
 | **LinkedIn** | Product Manager | Problem Solving / Product Strategy | Design a supply chain strategy for a food truck business expanding into new regions. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 28 |
 | **Airbnb** | Product Manager | Analytical / Technical | How would you factor in the cost of labor for installing hardware across SF? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 27 |
 | **Amazon** | Product Manager | Product Design / System Design | Imagine you are the PM for a major airline; how do you design a Loyalty-First booking flow? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 26 |
-| **Stripe** | Product Manager | Product Sense / Product Strategy | How would you solve the problem of shoplifting and errors in automated stores? | [📖 Guide](https://www.linkjob.ai/interview-questions/stripe-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 25 |
 
 </details>
 
@@ -130,6 +129,7 @@ Each table lists the company, role/track, interview round, a concise summary of 
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
+| **ByteDance (TikTok USDS)** | Machine Learning Engineer | Onsite | Describe the most complex modeling project you've worked on; write loss functions from scratch: derive binary cross-entropy via maximum likelihood, write logistic loss with the sigmoid, and explain the difference between logistic loss and cross-entropy; then implement a transformer from scratch, including the attention function, and explain how attention is structured (Q @ K.T and onward). | [📖 Guide](https://www.linkjob.ai/interview-questions/tiktok-interview-process/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Jan 1 |
 | **Yahoo** | Research Scientist | Hiring Manager Screen + Five-Round Onsite | Hiring manager screen: project deep dive plus standard ML, deep learning and LLM theory questions. Onsite: (1) cross-functional: why this company and role, and your most impactful project; (2) ML coding with no AI allowed: hand-write cosine similarity between document embeddings and compute mean average precision @K; (3) ML system design: design Yahoo Search end to end; (4) NLP: how would you use LLMs to improve Yahoo Search? (5) hiring manager: design an LLM-based Yahoo Search at the system level - the interface, how you know users are satisfied, how you collect data, and how you understand the user's real query intent. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 31 |
 | **Baseten** | Research Scientist (Post-Training) | Phone Screen | LLM routing: a small model has 80% accuracy at 1 unit per query and a large model has 95% accuracy at 10 units; reach at least 90% overall accuracy at minimum cost. (1) With a random router, what probability should go to the large model, and what is the minimum expected cost per query? (2) What is unrealistic about those assumptions, and why might a model's overall accuracy not reflect its performance on individual queries? (3) Design an ML model to replace the random router for single-turn queries: features, algorithm, prediction target, and how predictions become routing decisions. (4) How would you build inference cost into routing and choose the probability threshold so the learned router still hits 90% accuracy at minimum cost? (5) How would you extend the router to multi-turn conversations, and what new information and challenges arise? | [📖 Guide](https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 31 |
 | **OuterSignal** | Machine Learning Engineer | Technical Screen | Round 1 screen for an engineering-heavy MLE role: besides SFT, have you worked on RLVR / GRPO, and what interesting reward hacking did you run into during post-training; walk through your most insightful retrieval / ranking project; which recommender architecture do you prefer or commonly use (e.g., two-tower), and what is the ratio of deep learning to traditional ML on your team; describe your stack - which databases you use, which continuous training and evaluation services and pipelines you built or needed to understand, your training and inference infra, GPUs and cloud provider, and whether you do inference engineering yourselves or have a dedicated team. | [📖 Guide](https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 30 |
@@ -140,7 +140,6 @@ Each table lists the company, role/track, interview round, a concise summary of 
 | **LinkedIn** | Staff Machine Learning Engineer | Onsite (Coding, ML Foundations, AI Coding, ML System Design) | Five-round staff MLE onsite: (1) implement an AlertManager that records alerts of different severities, queries alerts from the last 15 minutes, counts the severity distribution for the current calendar hour, and aggregates the last 15 minutes by minute to find, for each minute, the first later minute with a higher alert volume; (2) logistic regression deep dive (assumptions, MLE, loss and gradient derivation, cross-entropy vs. MSE, behavior on linearly separable data) plus overfitting from high-dimensional sparse feature crosses and what to check, in priority order, when offline metrics improve but the online A/B test does not; (3) with an AI coding agent allowed, benchmark and optimize inference of a character-level language model without changing its output, then apply INT8 quantization to the embedding and evaluate the quality loss; and (4) design a LinkedIn Ads Qualified Lead Optimization system that uses downstream conversion signals from advertisers' CRMs (multi-stage conversion funnel, multi-task learning, delayed feedback, label construction, auction ranking). | [📖 Guide](https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 28 |
 | **Pinterest** | Machine Learning Engineer | Technical Screen (Coding / ML Fundamentals) | One-hour phone screen: (1) given a dictionary mapping group ids to elements (an element can appear in several groups), write a class that tells whether two elements are connected directly or through chains of shared groups; and (2) ML basics: explain bias vs. variance, whether vanishing gradients are more likely in shallow or later layers, and what logistic regression is. | [📖 Guide](https://www.linkjob.ai/interview-questions/pinterest-codesignal-prep-experience-strategies-2025/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 27 |
 | **Uber** | Machine Learning Engineer | Virtual Onsite (Coding / Algorithms / ML System Design) | Virtual onsite loop: (1) count distinct travelers for each consecutive 3-city destination triplet from an unordered trip log (with follow-up when the log exceeds memory using sharding/MapReduce); (2) implement a random 3x9 bingo card generator with 5 numbers per row, at least one non-zero cell per column, and column-specific number ranges; and (3) design an ML system to predict ride-hailing trip duration from offline trip history and noisy real-time GPS updates every 3 seconds. | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 26 |
-| **Apple** | Machine Learning Engineer | Onsite (System Design / Coding / Agentic AI) | Agentic AI virtual onsite: (1) design an agentic AI system to process a real-time data stream; (2) implement an LRU cache (with Python OrderedDict, LFU follow-up, and CAP theorem discussion); and (3) answer agentic design questions (when to use multi-agent systems, RAG vs. regex, long-context handling, context assembly) followed by designing ChatGPT. | [📖 Guide](https://www.linkjob.ai/interview-questions/apple-machine-learning-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=ml) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=ml) | Dec 25 |
 
 </details>
 <!-- TABLE_END -->
@@ -160,9 +159,9 @@ Each table lists the company, role/track, interview round, a concise summary of 
 <!-- FAQ_START -->
 ## FAQ
 
-### Where can I find 2026 North America tech interview questions?
+### Where can I find 2027 North America tech interview questions?
 
-This repository lists **2026 North America tech interview questions** reported at major tech companies, including Google, Meta, Amazon, Microsoft, Apple, OpenAI, Stripe, Uber, and Databricks. Each row is a one-line summary of a publicly shared candidate experience, plus a Linkjob AI guide when one matches.
+This repository lists **2027 North America tech interview questions** reported at major tech companies, including Google, Meta, Amazon, Microsoft, Apple, OpenAI, Stripe, Uber, and Databricks. Each row is a one-line summary of a publicly shared candidate experience, plus a Linkjob AI guide when one matches.
 
 ### How are questions curated every day?
 
