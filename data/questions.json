@@ -1371,6 +1371,32 @@
       "source_url": "https://prachub.com/interview-experiences/intuit-staff-data-scientist-interview-experience-an-offer-in-one-month-with-a-team-specific-craft-demo",
       "source_title": "Intuit Staff Data Scientist Interview Experience: An Offer in One Month with a Team-Specific Craft Demo | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "swe-35",
+      "role": "swe",
+      "company": "Microsoft",
+      "track": "Software Engineer Intern (Summer 2027, Full-Stack)",
+      "round": "Two Back-to-Back Virtual Onsites",
+      "question": "VO1: deep resume dive (your impact and your role on the project) and how you use GenAI; coding: process a string and remove duplicates. VO2: behavioral questions on conflict and failure; coding: on a 3x3 board (a bit like Gomoku), determine whether there are three connected pieces, where adjacency counts in all eight directions (up, down, left, right and the diagonals).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/microsoft-internship-interview/",
+      "related_guide_match": "company (Microsoft internship interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-two-back-to-back-virtual-onsites-for-a-summer-2027-full-stack-role",
+      "source_title": "Microsoft Software Engineer Interview Experience: Two Back-to-Back Virtual Onsites for a Summer 2027 Full-Stack Role | PracHub",
+      "date_added": "Dec 31"
+    },
+    {
+      "id": "pm-20",
+      "role": "pm",
+      "company": "American Express",
+      "track": "Product Manager",
+      "round": "Phone Screen + Two 45-Minute Zoom Interviews",
+      "question": "Product design: design an app for the AfroTech conference, write user stories, and explain how you would implement the most important features. Also discussed: product requirements, goal setting, and the difference between a product manager and a product owner. Behavioral: your career and an example of difficult work.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/",
+      "related_guide_match": "role (PM guide)",
+      "source_url": "https://prachub.com/interview-experiences/american-express-product-manager-interview-with-live-product-design-and-user-stories-1811",
+      "source_title": "American Express Product Manager interview with live product design and user stories | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
