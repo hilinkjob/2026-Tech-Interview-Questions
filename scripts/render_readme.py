@@ -65,6 +65,11 @@ def parse_date_added(date_added, generated):
     return candidate
 
 
+def date_added_year(date_added, generated):
+    parsed = parse_date_added(date_added, generated)
+    return str(parsed.year) if parsed is not None else str(generated.year)
+
+
 def date_key(d, generated=None):
     if generated is not None:
         parsed = parse_date_added(d, generated)
@@ -138,7 +143,7 @@ def build_block(data):
     out = []
     latest = max((q["date_added"] for q in qs), key=lambda d: date_key(d, generated), default="")
     counts = {r: sum(1 for q in qs if q["role"] == r) for r in ROLE_ORDER}
-    out.append(f"<p align=\"center\"><sub>Last updated: <b>{latest}, {generated.year}</b> · {len(qs)} questions · "
+    out.append(f"<p align=\"center\"><sub>Last updated: <b>{latest}, {date_added_year(latest, generated)}</b> · {len(qs)} questions · "
                + " · ".join(f"{r.upper()} {counts[r]}" for r in ROLE_ORDER) + "</sub></p>")
     out.append("")
     for role in ROLE_ORDER:
@@ -185,7 +190,7 @@ def build_update_log(data, latest, year):
     lines = [
         "## Daily Update Log",
         "",
-        f"This repository is updated **every day**. Latest addition: **{latest}, {year}** — {latest_total} questions ({breakdown}).",
+        f"This repository is updated **every day**. Latest addition: **{latest}, {date_added_year(latest, generated)}** — {latest_total} questions ({breakdown}).",
         "",
         "| Date added | New questions | SWE | Data | PM | ML |",
         "| --- | ---: | ---: | ---: | ---: | ---: |",
@@ -193,7 +198,8 @@ def build_update_log(data, latest, year):
     for d in dates:
         counts = by_date[d]
         total = sum(counts[r] for r in ROLE_ORDER)
-        date_cell = f"**{esc(d)}, {year}**" if d == latest else f"{esc(d)}, {year}"
+        date_year = date_added_year(d, generated)
+        date_cell = f"**{esc(d)}, {date_year}**" if d == latest else f"{esc(d)}, {date_year}"
         total_cell = f"**{total}**" if d == latest else str(total)
         lines.append(
             f"| {date_cell} | {total_cell} | {counts['swe']} | {counts['data']} | {counts['pm']} | {counts['ml']} |"
@@ -242,7 +248,7 @@ def build_role_page(data, role, latest, year):
         "  </a>",
         "</p>",
         "",
-        f"**{len(rows)} questions** for {name} roles in North America, curated daily for {year} and listed newest first. Last update: **{latest}, {year}**.",
+        f"**{len(rows)} questions** for {name} roles in North America, curated daily for {year} and listed newest first. Last update: **{latest}, {date_added_year(latest, parse_generated_at(data))}**.",
         "",
         f"## {name} Questions",
         "",
@@ -423,7 +429,8 @@ def validate(data, year, latest):
     if block.count("<details open>") != 1 or block.count("</details>") != len(ROLE_ORDER):
         errors.append("role <details> blocks were not preserved")
     dates = sorted({q["date_added"] for q in data["questions"]}, key=lambda d: date_key(d, generated), reverse=True)
-    if not log or f"**{latest}, {year}**" not in log:
+    latest_year = date_added_year(latest, generated)
+    if not log or f"**{latest}, {latest_year}**" not in log:
         errors.append("update log is missing the latest date")
     log_rows = [split_row(ln) for ln in log.splitlines() if ln.startswith("| ") and "Date added" not in ln and "---" not in ln]
     logged = {}
@@ -432,8 +439,12 @@ def validate(data, year, latest):
             errors.append(f"update log row has {len(cols)} columns: {cols}")
             continue
         day = cols[0].strip("*")
-        if day.endswith(f", {year}"):
-            day = day[: -(len(year) + 2)]
+        if ", " in day:
+            date_part, year_part = day.rsplit(", ", 1)
+            expected_year = date_added_year(date_part, generated)
+            if year_part != expected_year:
+                errors.append(f"update log year for {date_part} is {year_part}, expected {expected_year}")
+            day = date_part
         try:
             total = int(cols[1].strip("*"))
             per_role = [int(cols[i]) for i in range(2, 6)]
