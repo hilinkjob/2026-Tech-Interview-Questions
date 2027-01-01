@@ -138,7 +138,7 @@ def build_block(data):
     out = []
     latest = max((q["date_added"] for q in qs), key=lambda d: date_key(d, generated), default="")
     counts = {r: sum(1 for q in qs if q["role"] == r) for r in ROLE_ORDER}
-    out.append(f"<p align=\"center\"><sub>Last updated: <b>{latest}, 2026</b> · {len(qs)} questions · "
+    out.append(f"<p align=\"center\"><sub>Last updated: <b>{latest}, {generated.year}</b> · {len(qs)} questions · "
                + " · ".join(f"{r.upper()} {counts[r]}" for r in ROLE_ORDER) + "</sub></p>")
     out.append("")
     for role in ROLE_ORDER:

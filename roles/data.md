@@ -1,4 +1,4 @@
-# 2026 Data Science & Analytics (Data) Tech Interview Questions — North America
+# 2027 Data Science & Analytics (Data) Tech Interview Questions — North America
 
 [← Back to all questions](../README.md) · [Software Engineering (SWE)](./swe.md) · [Product Management (PM)](./pm.md) · [Machine Learning & AI (ML)](./ml.md)
 
@@ -8,7 +8,7 @@
   </a>
 </p>
 
-**10 questions** for Data Science & Analytics (Data) roles in North America, curated daily for 2026 and listed newest first. Last update: **Dec 31, 2026**.
+**9 questions** for Data Science & Analytics (Data) roles in North America, curated daily for 2027 and listed newest first. Last update: **Jan 1, 2027**.
 
 ## Data Science & Analytics (Data) Questions
 
@@ -23,7 +23,6 @@
 | **Capital One** | Senior Data Scientist (DS Manager) | Onsite (Business Case / Role Play) | Senior DS onsite: (1) business case: given a vegan burger's selling price and cost, compute the profit; then, given the previous price and cost, work out how many burgers must be sold at a 2:3 ratio to reach the previous profit level and how many to maintain the previous margin, and discuss which factors you would consider and what could make it fail; (2) role play: a store has a very long customer line - how would you solve it? | [📖 Guide](https://www.linkjob.ai/interview-questions/capital-one-codesignal-questions-preparation-tips-experience/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 28 |
 | **Circle** | Data Scientist | Technical Screen (SQL) | SQL screen on three tables (transactions, users, and asset decimal places): (1) calculate each account's net flow, adding inflows and subtracting outflows, converting BIGINT timestamps to DATETIME in MySQL and matching the expected output to exactly two decimal places; and (2) after a switch to PostgreSQL, compute the time elapsed in days between each account's first and last transactions. | [📖 Guide](https://www.linkjob.ai/interview-questions/circle-codesignal-test/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 27 |
 | **Databricks** | Data Engineer | Technical Assessment / Architecture Loop | Multi-stage data engineering loop: (1) complete 3–4 online PySpark and Spark SQL coding exercises; (2) walk solution architects through designing an end-to-end data pipeline from the ground up; and (3) troubleshoot Spark internals (including how spill works) alongside SQL and Spark performance-tuning scenarios. | [📖 Guide](https://www.linkjob.ai/interview-questions/databricks-software-engineer-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 26 |
-| **Uber** | Data Scientist | Technical Screen / Onsite | Two-part technical loop: (1) write SQL aggregations computing grouped category means and answer applied A/B testing and causal inference questions focused on experiment design and statistical validity; (2) solve graph algorithm problems in a follow-up coding round. | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 25 |
 
 <p align="center">
   <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=role_footer&utm_campaign=data">
