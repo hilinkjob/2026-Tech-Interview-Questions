@@ -19,17 +19,17 @@ Each role has its own page listing every question, newest first. Counts update w
 
 | [Software Engineering (SWE)](./roles/swe.md) | [Data Science & Analytics (Data)](./roles/data.md) | [Product Management (PM)](./roles/pm.md) | [Machine Learning & AI (ML)](./roles/ml.md) |
 | :---: | :---: | :---: | :---: |
-| 11 questions | 10 questions | 8 questions | 11 questions |
+| 12 questions | 10 questions | 9 questions | 11 questions |
 <!-- BROWSE_END -->
 
 <!-- UPDATE_LOG_START -->
 ## Daily Update Log
 
-This repository is updated **every day**. Latest addition: **Dec 31, 2026** — 6 questions (SWE 1 · DATA 2 · PM 1 · ML 2).
+This repository is updated **every day**. Latest addition: **Dec 31, 2026** — 8 questions (SWE 2 · DATA 2 · PM 2 · ML 2).
 
 | Date added | New questions | SWE | Data | PM | ML |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| **Dec 31, 2026** | **6** | 1 | 2 | 1 | 2 |
+| **Dec 31, 2026** | **8** | 2 | 2 | 2 | 2 |
 | Dec 30, 2026 | 9 | 3 | 2 | 1 | 3 |
 | Dec 29, 2026 | 9 | 3 | 2 | 2 | 2 |
 | Dec 28, 2026 | 4 | 1 | 1 | 1 | 1 |
@@ -68,14 +68,15 @@ This repository is updated **every day**. Latest addition: **Dec 31, 2026** — 
 Each table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance. Click a section to expand it, or open the matching page from [Browse by Role](#browse-by-role).
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 31, 2026</b> · 40 questions · SWE 11 · DATA 10 · PM 8 · ML 11</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 31, 2026</b> · 42 questions · SWE 12 · DATA 10 · PM 9 · ML 11</sub></p>
 
 <details open>
-<summary><b>💻 Software Engineering (SWE)</b> — 11 questions</summary>
+<summary><b>💻 Software Engineering (SWE)</b> — 12 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
 | **LinkedIn** | Staff Software Engineer | Phone Screen + Five-Round Onsite | Phone screen: behavioral questions (what would you do if you disagreed with product on the scope of the first version? how do you keep from becoming a bottleneck for others? an example of fixing a performance issue without adding machines), then coding Insert Delete GetRandom O(1), with a follow-up on handling sharding and consistency in production. Onsite: (1) coding: Max Stack, follow-up on thread safety and lock-granularity tradeoffs; (2) AI coding: inside a large codebase, write a four-part merge orchestrator that combines two data sources into one database for downstream use, judged on how you use AI to read, write and review code; (3) applied AI: building and maintaining LLM systems in production; (4) system design: an IP denylist that decides whether to allow or reject a request, given a black-box isMalicious API that takes about 30 seconds to return (async processing, queues, caching and eviction); (5) hiring manager: your hardest project, managing cross-team dependencies, and measuring impact. | [📖 Guide](https://www.linkjob.ai/interview-questions/linkedin-software-engineer-interview-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 31 |
+| **Microsoft** | Software Engineer Intern (Summer 2027, Full-Stack) | Two Back-to-Back Virtual Onsites | VO1: deep resume dive (your impact and your role on the project) and how you use GenAI; coding: process a string and remove duplicates. VO2: behavioral questions on conflict and failure; coding: on a 3x3 board (a bit like Gomoku), determine whether there are three connected pieces, where adjacency counts in all eight directions (up, down, left, right and the diagonals). | [📖 Guide](https://www.linkjob.ai/interview-questions/microsoft-internship-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 31 |
 | **Plaid** | Software Engineer | Virtual Onsite | Virtual onsite: (1) system design: design ChatGPT, including conversation history and streaming replies; (2) AI coding: given a batch of credit card transactions as JSON, build the backend endpoint for a reporting dashboard feature (no UI) - Part 1: process the transaction JSON, wrap the data in an appropriate class and load it into the system; Part 2: add reporting features such as summaries and aggregations by category; (3) project / behavioral round; (4) hiring manager chat. | [📖 Guide](https://www.linkjob.ai/interview-questions/plaid-codesignal/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 30 |
 | **Ripple** | Senior Staff Software Engineer | Hiring Manager + OOD Coding | Two-round process: (1) 30-minute hiring manager call: walk through the architecture of your most important project and its hardest part; give a high-level architecture for a system that handles financial crime; how do you handle a service that depends on multiple external services when some of them are unreliable; how do you handle cross-org priority misalignment, align multiple teams that disagree with your architecture, and define a multi-year architecture vision; (2) 1-hour OOD coding with the interviewer acting as a product manager: design a runnable program that calculates a risk score for a financial transaction from rules based on country, transaction_type, and amount, where the rules are subject to change and every score must stay between 0 and 100 - clarify requirements and focus on communication and tradeoffs. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-software-engineers/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 30 |
 | **Nuro** | New Grad Software Engineer | Technical Screen (Coding System + Coding Algorithm) | Two back-to-back one-hour rounds: (1) coding system interview: implement a task scheduler with schedule and deschedule operations; (2) coding algorithm: a variation of LeetCode 528 - weighted random selection supporting add, remove, and generate; follow-up: what if the weights can be updated? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-software-engineers/?utm_source=github&utm_medium=blog_link&utm_campaign=swe) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=swe) | Dec 30 |
@@ -108,11 +109,12 @@ Each table lists the company, role/track, interview round, a concise summary of 
 </details>
 
 <details>
-<summary><b>🧭 Product Management (PM)</b> — 8 questions</summary>
+<summary><b>🧭 Product Management (PM)</b> — 9 questions</summary>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Datadog** | Product Manager | Four-Round Loop | Four rounds: (1) hiring manager: behavioral questions plus a metrics-related scenario; (2) analytical: a metrics question about Datadog's products - how would you improve or create a dashboard for a Datadog product like Bits AI? (3) engineering collaboration: tradeoffs and product depth on products you built, e.g., why did you choose an API vs an MCP server? (4) technical: system design - how would you design a WhatsApp feed? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 31 |
+| **American Express** | Product Manager | Phone Screen + Two 45-Minute Zoom Interviews | Product design: design an app for the AfroTech conference, write user stories, and explain how you would implement the most important features. Also discussed: product requirements, goal setting, and the difference between a product manager and a product owner. Behavioral: your career and an example of difficult work. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 31 |
 | **Salesforce** | Associate Product Manager (APM) | Behavioral | APM process of three 30-minute conversations (recruiter phone screen, hiring manager video interview, team member video interview): describe a time you dealt with a difficult stakeholder. The rounds also probed how well you use AI in your work, how ready you are to keep learning, and whether you ground your decisions in data. | [📖 Guide](https://www.linkjob.ai/hub/how-to-prepare-for-salesforce-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 30 |
 | **Spotify** | Product Manager | Problem Solving / Product Design | How would you design a crisis management app for local neighborhoods during a power outage? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 29 |
 | **Microsoft** | Product Manager | Product Design / Product Sense | Design a feature that automatically converts a video recipe into a text-based shopping list for the user. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 29 |
