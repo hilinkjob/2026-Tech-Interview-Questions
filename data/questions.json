@@ -1449,6 +1449,32 @@
       "source_url": "https://prachub.com/interview-experiences/robinhood-product-manager-interview-on-wallet-metrics-and-prediction-markets-15244",
       "source_title": "Robinhood product manager interview on wallet metrics and prediction markets | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "swe-37",
+      "role": "swe",
+      "company": "Google",
+      "track": "Software Engineer (L3)",
+      "round": "Technical Phone Screen",
+      "question": "About 45-minute L3 phone screen. Warm-up AI questions: when do you use AI to write code, when do you skip it, and how do you check the code it writes? Coding: given N points, count how many squares can be formed, including tilted ones (e.g. move from O(N^4) brute force to O(N^2) by treating each pair of points as a possible diagonal, computing the other two corners, and checking them in a point set without double-counting). Follow-ups: what changes if the input has duplicate points, and how would you count rhombuses instead of squares?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-software-engineer-interview/",
+      "related_guide_match": "company (Google software engineer interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/google-software-engineer-interview-experience-counting-tilted-squares-and-a-rhombus-follow-up-in-my-l3-screen",
+      "source_title": "Google Software Engineer Interview Experience: Counting Tilted Squares and a Rhombus Follow-Up in My L3 Screen | PracHub",
+      "date_added": "Jan 1"
+    },
+    {
+      "id": "ml-27",
+      "role": "ml",
+      "company": "Decagon",
+      "track": "Machine Learning Engineer",
+      "round": "System Design Screen + Fine-Tuning Take-Home + Onsite",
+      "question": "System design screen: design a RAG system in a shared doc and discuss extensions, and explain the difference between RL and SFT. Take-home: fine-tune a model on the company's dataset with both full-parameter and partial-parameter tuning (AI allowed, GPUs provided), then present it in 30 minutes. Onsite: (1) whiteboard a post-training system that supports both SFT and RL: how do you schedule both on a shared GPU pool and split GPUs between them, how do you design async infrastructure, what is KL divergence and forward vs. reverse KL, and how do Adam and SGD work; (2) behavioral: how you explore and narrow down research directions, plus sketch how you would train a TTS model, including the loss and data; (3) 75-minute AI coding: build an AI gateway router backend optimized for latency and concurrency, then discuss scaling it in production and reliability vs. performance tradeoffs.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/google-machine-learning-engineer-interview/",
+      "related_guide_match": "role (ML engineer guide)",
+      "source_url": "https://prachub.com/interview-experiences/decagon-machine-learning-engineer-interview-experience-rejected-after-a-fine-tuning-take-home-and-three-onsite-rounds",
+      "source_title": "Decagon Machine Learning Engineer Interview Experience: Rejected After a Fine-Tuning Take-Home and Three Onsite Rounds | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
