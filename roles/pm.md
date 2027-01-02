@@ -8,7 +8,7 @@
   </a>
 </p>
 
-**9 questions** for Product Management (PM) roles in North America, curated daily for 2027 and listed newest first. Last update: **Jan 1, 2027**.
+**8 questions** for Product Management (PM) roles in North America, curated daily for 2027 and listed newest first. Last update: **Jan 2, 2027**.
 
 ## Product Management (PM) Questions
 
@@ -22,7 +22,6 @@
 | **Microsoft** | Product Manager | Product Design / Product Sense | Design a feature that automatically converts a video recipe into a text-based shopping list for the user. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 29 |
 | **LinkedIn** | Product Manager | Problem Solving / Product Strategy | Design a supply chain strategy for a food truck business expanding into new regions. | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 28 |
 | **Airbnb** | Product Manager | Analytical / Technical | How would you factor in the cost of labor for installing hardware across SF? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 27 |
-| **Amazon** | Product Manager | Product Design / System Design | Imagine you are the PM for a major airline; how do you design a Loyalty-First booking flow? | [📖 Guide](https://www.linkjob.ai/hub/ai-interview-assistant-for-product-manager/?utm_source=github&utm_medium=blog_link&utm_campaign=pm) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=pm) | Dec 26 |
 
 <p align="center">
   <a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=role_footer&utm_campaign=pm">

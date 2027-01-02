@@ -1,6 +1,6 @@
 {
   "repo": "Daily North America Tech Interview Questions by Linkjob.ai",
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "roles": {
     "swe": {
       "name": "Software Engineering (SWE)",
@@ -1475,6 +1475,32 @@
       "source_url": "https://prachub.com/interview-experiences/decagon-machine-learning-engineer-interview-experience-rejected-after-a-fine-tuning-take-home-and-three-onsite-rounds",
       "source_title": "Decagon Machine Learning Engineer Interview Experience: Rejected After a Fine-Tuning Take-Home and Three Onsite Rounds | PracHub",
       "date_added": "Jan 1"
+    },
+    {
+      "id": "swe-38",
+      "role": "swe",
+      "company": "Meta",
+      "track": "Backend Engineer (E5 Infra)",
+      "round": "Phone Screen + Virtual Onsite (Coding, AI-Enabled Coding, Infra System Design, Behavioral)",
+      "question": "Phone screen (45 min, CoderPad, no running code): given task logs (start_time, end_time, memory_mb), find peak memory usage and return every time interval where usage hits that peak (sweep line; handle a task ending the same second another starts and merging adjacent peak intervals); then a Shortest Path in Binary Matrix variant that must reconstruct the path itself. Onsite coding (no running code): (1) wildcard config matcher: rules (env, region, service) -> config_version where each field is a value or *, exact matches outrank *, ties broken by field priority left to right; (2) rate limiter with a dynamic penalty: at most N requests per sliding window of length T, a user who hits the limit is blocked for a K-second cooldown, blocked requests don't count toward later windows, return all blocked events. 60-min AI-enabled coding in a multi-file repo with built-in AI: fix a bug in a task scheduler, add dependencies and retries, then optimize under concurrency and performance constraints. Infra system design (45 min): design real-time ad-click aggregation with low-latency live counts and billing-accurate data, covering hot-key splitting for a viral ad, watermarks and late data, exactly-once processing without double billing, and reconciling real-time with offline batch.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/meta-ai-coding-interview/",
+      "related_guide_match": "company (Meta AI coding interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/meta-senior-backend-engineer-interview-experience-an-ai-refactor-cost-me-nearly-20-minutes-in-my-e5-infra-loop",
+      "source_title": "Meta Senior Backend Engineer Interview Experience: An AI Refactor Cost Me Nearly 20 Minutes in My E5 Infra Loop | PracHub",
+      "date_added": "Jan 2"
+    },
+    {
+      "id": "ml-28",
+      "role": "ml",
+      "company": "OpenAI",
+      "track": "Machine Learning Engineer",
+      "round": "Technical Screen (Two ML Coding Questions)",
+      "question": "Two ML coding questions. (1) Prefix matrix product (75 min, four parts): write an in-place forward pass with your own test cases, explain why autograd does not work with it and write an out-of-place version; write the backward pass; adapt a provided generic Hillis-Steele (HS) scan to implement a parallel forward pass (the supplied scan uses a for loop where a batched matrix multiplication belongs, so watch tensor shapes and the stack dimension); then use the generic scan to implement the backward pass, with a combine operation that relies on associativity. (2) Streaming entropy (60 min, four parts): a regular forward pass, a numerically stable forward pass, an online forward pass, and an online stable forward pass that must be single-pass.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/openai-ml-interview/",
+      "related_guide_match": "company (OpenAI ML interview guide)",
+      "source_url": "https://prachub.com/interview-experiences/openai-machine-learning-engineer-interview-experience-prefix-matrix-products-and-streaming-entropy",
+      "source_title": "OpenAI Machine Learning Engineer Interview Experience: Prefix Matrix Products and Streaming Entropy | PracHub",
+      "date_added": "Jan 2"
     }
   ]
 }
